@@ -11,22 +11,19 @@ Download the model. You have few options.
 GGUF/Ollama Model Efficiency Ranking (Light to Heavy)
 
 ```bash
-+----------------------------+----------+----------+---------+--------+-----------------------------+
-| Model                      | Size     | GPU RAM  | CPU RAM | Speed  | Notes                       |
-+----------------------------+----------+----------+---------+--------+-----------------------------+
-| phi3:mini (3.8B)          | 1.8 GB   | 4 GB     | 8 GB    | ★★★★★ | Very fast, low memory use   |
-| gemma:2b                 | 1.5 GB   | 4 GB     | 8 GB    | ★★★★★ | Great for small devices     |
-| tinyllama:1.1b           | 0.9 GB   | 3 GB     | 6 GB    | ★★★★★ | Extremely lightweight       |
-| orca-mini:3b             | 1.9 GB   | 4 GB     | 8 GB    | ★★★★☆ | Efficient, very compact     |
-| llama3:8b                | 4.7 GB   | 8 GB     | 16 GB   | ★★★★☆ | Good all-around model       |
-| phi3:medium (14B)        | 7.0 GB   | 10 GB    | 20 GB   | ★★★★☆ | High quality, balanced size |
-| mistral:7b               | 4.1 GB   | 7 GB     | 16 GB   | ★★★★☆ | Balanced, multilingual      |
-| codellama:7b             | 4.2 GB   | 7 GB     | 16 GB   | ★★★★☆ | Optimized for code          |
-| llama3:70b               | 40 GB    | 48 GB    | 64 GB   | ★★☆☆☆ | Very powerful, but heavy    |
-| llama2:70b               | 39 GB    | 48 GB    | 64 GB   | ★★☆☆☆ | Older, large-scale model    |
-| llama4:scout (17B 6E)    | 67 GB    | 24 GB+   | 41 GB   | ★★★☆☆ | Newest MoE model (fast-ish) |
-| llama4:maverick (70B+)   | 245 GB   | 64 GB+   | 128 GB  | ★☆☆☆☆ | Massive, high-end only      |
-+----------------------------+----------+----------+---------+--------+-----------------------------+
+| Model                     | Size    | GPU RAM | CPU RAM | Speed  | Notes                       |
+| phi3:mini (3.8B)          | 1.8 GB  | 4 GB    | 8 GB    | *****  | Very fast, low memory use   |
+| gemma:2b                  | 1.5 GB  | 4 GB    | 8 GB    | *****  | Great for small devices     |
+| tinyllama:1.1b            | 0.9 GB  | 3 GB    | 6 GB    | *****  | Extremely lightweight       |
+| orca-mini:3b              | 1.9 GB  | 4 GB    | 8 GB    | ****   | Efficient, very compact     |
+| llama3:8b                 | 4.7 GB  | 8 GB    | 16 GB   | ****   | Good all-around model       |
+| phi3:medium (14B)         | 7.0 GB  | 10 GB   | 20 GB   | ****   | High quality, balanced size |
+| mistral:7b                | 4.1 GB  | 7 GB    | 16 GB   | ****   | Balanced, multilingual      |
+| codellama:7b              | 4.2 GB  | 7 GB    | 16 GB   | ****   | Optimized for code          |
+| llama3:70b                | 40 GB   | 48 GB   | 64 GB   | **     | Very powerful, but heavy    |
+| llama2:70b                | 39 GB   | 48 GB   | 64 GB   | **     | Older, large-scale model    |
+| llama4:scout (17B 6E)     | 67 GB   | 24 GB+  | 41 GB   | ***    | Newest MoE, fast-ish        |
+| llama4:maverick (70B+)    | 245 GB  | 64 GB+  | 128 GB  | *      | Massive, high-end only      |
 
 ```
 
