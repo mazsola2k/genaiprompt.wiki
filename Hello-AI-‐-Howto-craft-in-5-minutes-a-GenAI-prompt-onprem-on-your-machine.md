@@ -4,7 +4,6 @@ You have two major path-s on this journey:
 
 ```bash
 | Model                      | Size       | GPU RAM    | CPU RAM    | Speed | Notes                          |
-|----------------------------|------------|------------|------------|-------|-------------------------------|
 | tinybert                   | ~50 MB     | 1-2 GB     | 2-4 GB     | ***** | Very small, mobile-friendly    |
 | distilbert-base-uncased    | ~250 MB    | 2-4 GB     | 4-8 GB     | ****  | Compressed BERT baseline       |
 | bert-base-uncased          | ~420 MB    | 4-6 GB     | 8-12 GB    | ***   | Classic BERT base              |
@@ -25,6 +24,7 @@ You have two major path-s on this journey:
 | llama-3 13B               | ~27 GB     | 20-24 GB   | 32-48 GB   | *     | LLaMA v3 large                |
 | llama-4 scout 17B         | ~26 GB     | 18-20 GB   | 32-48 GB   | *     | LLaMA 4 Scout 17B             |
 | llama-4 70B               | ~67 GB     | 40-48 GB   | 64+ GB     |       | LLaMA 4 full size             |
+
 ```
 
 
