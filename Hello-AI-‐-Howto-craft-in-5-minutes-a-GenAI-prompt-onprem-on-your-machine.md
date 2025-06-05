@@ -29,7 +29,12 @@ You have two major path-s on this journey:
 ```
 
 
-2. If you have a laptop mainly with CPU power you good to go with the Ollama implementation
+2. 
+
+<img width="1247" alt="image" src="https://github.com/user-attachments/assets/a63b220d-1547-4372-95d4-ee1d23e0bb1f" />
+
+
+3. If you have a laptop mainly with CPU power you good to go with the Ollama implementation
 
 
 Download the model. You have few options.
