@@ -2,6 +2,7 @@ You have two major path-s on this journey:
 
 1. If you have a decent nVidia based GPU in your machine 12+ or 24+ Gigs of ram - go with for example transformers and hugginface implementation
 
+```bash
 | Model                      | Size       | GPU RAM    | CPU RAM    | Speed | Notes                          |
 |----------------------------|------------|------------|------------|-------|-------------------------------|
 | tinybert                   | ~50 MB     | 1-2 GB     | 2-4 GB     | ***** | Very small, mobile-friendly    |
@@ -24,7 +25,7 @@ You have two major path-s on this journey:
 | llama-3 13B               | ~27 GB     | 20-24 GB   | 32-48 GB   | *     | LLaMA v3 large                |
 | llama-4 scout 17B         | ~26 GB     | 18-20 GB   | 32-48 GB   | *     | LLaMA 4 Scout 17B             |
 | llama-4 70B               | ~67 GB     | 40-48 GB   | 64+ GB     |       | LLaMA 4 full size             |
-
+```
 
 
 2. If you have a laptop mainly with CPU power you good to go with the Ollama implementation
