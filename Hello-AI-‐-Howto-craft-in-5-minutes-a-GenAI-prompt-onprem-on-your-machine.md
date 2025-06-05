@@ -29,7 +29,10 @@ You have two major path-s on this journey:
 ```
 
 
-2. 
+2. llama_cpp 
+
+<img width="1246" alt="image" src="https://github.com/user-attachments/assets/d4eef791-025e-4af7-b359-4e1d1c727d7a" />
+
 
 <img width="1247" alt="image" src="https://github.com/user-attachments/assets/a63b220d-1547-4372-95d4-ee1d23e0bb1f" />
 
