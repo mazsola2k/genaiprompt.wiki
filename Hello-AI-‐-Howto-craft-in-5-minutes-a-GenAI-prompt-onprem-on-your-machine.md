@@ -3,27 +3,28 @@ You have two major path-s on this journey:
 1. If you have a decent nVidia based GPU in your machine 12+ or 24+ Gigs of ram - go with for example transformers and hugginface implementation
 
 ```bash
-| Model                      | Size       | GPU RAM    | CPU RAM    | Speed | Notes                          |
-| tinybert                   | ~50 MB     | 1-2 GB     | 2-4 GB     | ***** | Very small, mobile-friendly    |
-| distilbert-base-uncased    | ~250 MB    | 2-4 GB     | 4-8 GB     | ****  | Compressed BERT baseline       |
-| bert-base-uncased          | ~420 MB    | 4-6 GB     | 8-12 GB    | ***   | Classic BERT base              |
-| roberta-base               | ~480 MB    | 4-6 GB     | 8-12 GB    | ***   | Robust BERT variant            |
-| albert-base-v2             | ~45 MB     | 2-4 GB     | 4-8 GB     | ****  | Parameter-efficient BERT       |
-| electra-base-discriminator | ~420 MB    | 4-6 GB     | 8-12 GB    | ***   | Efficient pretraining method   |
-| distilgpt2                | ~500 MB    | 4-6 GB     | 8-12 GB    | ***   | Small GPT2 variant             |
-| gpt2                      | ~500 MB    | 4-8 GB     | 8-16 GB    | **    | Popular autoregressive model   |
-| bart-base                 | ~560 MB    | 6-8 GB     | 12-16 GB   | **    | Seq2seq Transformer            |
-| t5-small                  | ~242 MB    | 4-6 GB     | 8-12 GB    | ****  | Small multitask T5             |
-| t5-base                   | ~892 MB    | 8-12 GB    | 16-24 GB   | **    | Versatile seq2seq              |
-| bloom-560m                | ~2 GB      | 6-8 GB     | 12-16 GB   | ***   | Bloom smaller variant          |
-| bloom-1b3                 | ~3.1 GB    | 8-12 GB    | 16-24 GB   | **    | Bloom medium size              |
-| llama-1 7B                | ~13 GB     | 10-12 GB   | 20-32 GB   | **    | LLaMA v1                      |
-| llama-2 7B                | ~13 GB     | 10-12 GB   | 20-32 GB   | **    | LLaMA v2                      |
-| llama-2 13B               | ~27 GB     | 20-24 GB   | 32-48 GB   | *     | LLaMA v2 large                |
-| llama-3 7B                | ~14 GB     | 10-12 GB   | 20-32 GB   | **    | LLaMA v3                      |
-| llama-3 13B               | ~27 GB     | 20-24 GB   | 32-48 GB   | *     | LLaMA v3 large                |
-| llama-4 scout 17B         | ~26 GB     | 18-20 GB   | 32-48 GB   | *     | LLaMA 4 Scout 17B             |
-| llama-4 70B               | ~67 GB     | 40-48 GB   | 64+ GB     |       | LLaMA 4 full size             |
+| Model                      | Size       | GPU RAM      | CPU RAM       | Speed  | Notes                          |
+| tinybert                   | ~50 MB     | 1-2 GB       | 2-4 GB        | *****  | Very small, mobile-friendly    |
+| distilbert-base-uncased    | ~250 MB    | 2-4 GB       | 4-8 GB        | ****   | Compressed BERT baseline       |
+| bert-base-uncased          | ~420 MB    | 4-6 GB       | 8-12 GB       | ***    | Classic BERT base              |
+| roberta-base               | ~480 MB    | 4-6 GB       | 8-12 GB       | ***    | Robust BERT variant            |
+| albert-base-v2             | ~45 MB     | 2-4 GB       | 4-8 GB        | ****   | Parameter-efficient BERT       |
+| electra-base-discriminator | ~420 MB    | 4-6 GB       | 8-12 GB       | ***    | Efficient pretraining method   |
+| distilgpt2                 | ~500 MB    | 4-6 GB       | 8-12 GB       | ***    | Small GPT2 variant             |
+| gpt2                       | ~500 MB    | 4-8 GB       | 8-16 GB       | **     | Popular autoregressive model   |
+| bart-base                  | ~560 MB    | 6-8 GB       | 12-16 GB      | **     | Seq2seq Transformer            |
+| t5-small                   | ~242 MB    | 4-6 GB       | 8-12 GB       | ****   | Small multitask T5             |
+| t5-base                    | ~892 MB    | 8-12 GB      | 16-24 GB      | **     | Versatile seq2seq              |
+| bloom-560m                 | ~2 GB      | 6-8 GB       | 12-16 GB      | ***    | Bloom smaller variant          |
+| bloom-1b3                  | ~3.1 GB    | 8-12 GB      | 16-24 GB      | **     | Bloom medium size              |
+| llama-1 7B                 | ~13 GB     | 10-12 GB     | 20-32 GB      | **     | LLaMA v1                      |
+| llama-2 7B                 | ~13 GB     | 10-12 GB     | 20-32 GB      | **     | LLaMA v2                      |
+| llama-2 13B                | ~27 GB     | 20-24 GB     | 32-48 GB      | *      | LLaMA v2 large                |
+| llama-3 7B                 | ~14 GB     | 10-12 GB     | 20-32 GB      | **     | LLaMA v3                      |
+| llama-3 13B                | ~27 GB     | 20-24 GB     | 32-48 GB      | *      | LLaMA v3 large                |
+| llama-4 scout 17B          | ~26 GB     | 18-20 GB     | 32-48 GB      | *      | LLaMA 4 Scout 17B             |
+| llama-4 70B                | ~67 GB     | 40-48 GB     | 64+ GB        |        | LLaMA 4 full size             |
+
 
 ```
 
