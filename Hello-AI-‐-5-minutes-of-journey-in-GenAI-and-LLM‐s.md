@@ -60,8 +60,7 @@
 Real-life example:
 If you ask both models for detailed instructions on how to build a complex software system, Mixtral 46B might provide a thorough, step-by-step plan, while Mistral 7B could miss some important details or oversimplify. However, even the bigger Mixtral 46B might not know about a brand-new programming framework released yesterday, since its training data only goes up to a certain date and it can’t access the latest information.
 
-
-## Summary: Bottleneck – Video RAM & RAM
+## Bottleneck – Video RAM & RAM
 
 **VRAM bottleneck** happens when your GPU doesn’t have enough memory to load and run large AI models efficiently. This limits the size and speed of models you can use, especially for deep learning and large language models.
 
