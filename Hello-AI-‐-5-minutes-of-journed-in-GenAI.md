@@ -53,6 +53,9 @@
 *Parameter counts for GPT are not official; they are estimated for comparison purposes.   
 
 **Bottleneck - Video RAM**
+Video RAM (VRAM) is the memory available on a GPU (graphics card) used to store and process data for high-speed parallel operations. When running deep learning models, especially large ones, VRAM is a crucial resource.
+
+**Solution:**
 
 Quantization shrinks AI models so they use less memory and run much faster, especially on regular laptops and phones. For power users, this means you can run large language models locally, get faster responses, and use less hardware resources without needing a powerful GPU.
 
