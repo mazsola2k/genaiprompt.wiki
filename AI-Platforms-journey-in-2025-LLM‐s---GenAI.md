@@ -46,6 +46,16 @@
 | Gemma 2B             | 2B             | 2–3       | 4–6      | Ultra-lightweight, for minimal hardware, simple queries only                           | Yes     | Apache-2.0   |
 | GPT-3.5              | ~13B*          | N/A       | N/A      | Very capable, good for most tasks, only available via API/service                      | No      | Proprietary  |
 | GPT-4                | ~70B*          | N/A       | N/A      | Highly capable, advanced reasoning, only available via API/service                     | No      | Proprietary  |
+| GPT-4.1              | ~70B*          | N/A       | N/A      | Most advanced GPT (as of 2024), improved reasoning, only via API/service               | No      | Proprietary  |
+
+*Approximate parameters; actual for GPT-3.5/4/4.1 are not public.
+
+**Legend:**  
+- Meta (restr.): Meta custom, commercial use allowed with restrictions  
+- DeepSeek: DeepSeek Open Model License (permissive, some limits)  
+- Apache-2.0: Permissive open-source  
+- MIT: Permissive open-source  
+- Proprietary: API/service only, not downloadable
 
 
 *Estimated parameter counts for GPT-3.5 and GPT-4; actual numbers are not disclosed by OpenAI.
