@@ -30,36 +30,18 @@ Available by Platforms
 | Ollama                   |   Yes   |   Yes   |   Yes   | Official support for all three OSes; built-in model management and GPU acceleration (NVIDIA/Metal)     |
 
 
-+--------------------+---------+--------+--------------------+---------------------+---------------------+
-| Model Name         | VRAM    | RAM    | Purpose            | HuggingFace         | GGUF                |
-+--------------------+---------+--------+--------------------+---------------------+---------------------+
-| Llama-2 7B         | 8 GB    | 16 GB  | General LLM        | Yes                 | Yes                 |
-| Llama-2 13B        | 16 GB   | 24 GB  | General LLM        | Yes                 | Yes                 |
-| Llama-2 70B        | 48 GB   | 128 GB | General LLM        | Yes                 | Yes                 |
-| Llama-3 8B         | 8 GB    | 16 GB  | General LLM        | Yes                 | Yes                 |
-| Llama-3 70B        | 48 GB   | 128 GB | General LLM        | Yes                 | Yes                 |
-| Llama-4 8B         | 8 GB    | 16 GB  | General LLM        | Yes                 | Yes                 |
-| Llama-4 70B        | 48 GB   | 128 GB | General LLM        | Yes                 | Yes                 |
-| Llama-4 110B       | 70 GB   | 200 GB | General LLM        | Yes                 | Yes                 |
-| Mistral 7B         | 8 GB    | 16 GB  | General LLM        | Yes                 | Yes                 |
-| Mixtral 8x7B       | 32 GB   | 64 GB  | General LLM        | Yes                 | Yes                 |
-| Phi-3 Mini         | 4 GB    | 8 GB   | General LLM        | Yes                 | Yes                 |
-| Phi-3 Medium       | 16 GB   | 24 GB  | General LLM        | Yes                 | Yes                 |
-| GPT-2 (XL, 1.5B)   | 4 GB    | 8 GB   | General LLM        | Yes                 | Yes                 |
-| GPT-3 (175B)       | 350 GB  | 800 GB | General LLM        | No (API only)       | No                  |
-| GPT-4 (various)    | API     | API    | General LLM        | No (API only)       | No                  |
-| Falcon 7B          | 8 GB    | 16 GB  | General LLM        | Yes                 | Yes                 |
-| Falcon 40B         | 40 GB   | 96 GB  | General LLM        | Yes                 | Yes                 |
-| Gemma 2B           | 4 GB    | 8 GB   | General LLM        | Yes                 | Yes                 |
-| Gemma 7B           | 8 GB    | 16 GB  | General LLM        | Yes                 | Yes                 |
-| Qwen2 7B           | 8 GB    | 16 GB  | General LLM        | Yes                 | Yes                 |
-| Qwen2 72B          | 48 GB   | 128 GB | General LLM        | Yes                 | Yes                 |
-| Stable Diffusion   | 6-8 GB  | 16 GB  | Image Generation   | Yes                 | Some variants       |
-| SDXL               | 16 GB   | 24 GB  | Image Generation   | Yes                 | Some variants       |
-| Whisper (large)    | 10 GB   | 12 GB  | Speech-to-Text     | Yes                 | Yes                 |
-| Bark               | 8 GB    | 16 GB  | Text-to-Speech     | Yes                 | Yes                 |
-+--------------------+---------+--------+--------------------+---------------------+---------------------+
-
+| Model Name           | Parameters (B = Billion)   | Summary of Size Differences                                                           |
+|----------------------|---------------------------|---------------------------------------------------------------------------------------|
+| Llama 2 7B           | 7B                        | Smallest, fast, needs little RAM/VRAM, less accurate and less “smart” for complex tasks|
+| Llama 2 13B          | 13B                       | Medium, better language skills and reasoning, higher resource use                      |
+| Llama 2 70B          | 70B                       | Large, much better at nuanced tasks, requires high-end hardware                        |
+| Llama 3 8B           | 8B                        | Small, efficient, good for basic tasks and fast responses                              |
+| Llama 3 70B          | 70B                       | Large, state-of-the-art, more context and accuracy, high resource demands              |
+| Llama 4 Scout 17B    | 17B                       | Mid-large, strong performance, modern architecture, balances skill and efficiency      |
+| Mistral 7B           | 7B                        | Small, fast, efficient, good for quick/simple tasks                                    |
+| Mixtral 8x7B         | 46B total (Mixture)       | Uses multiple 7B experts, high performance, needs more RAM/VRAM                        |
+| Phi-3 Mini           | 3.8B                      | Very small, lightweight, good for simple queries                                       |
+| Gemma 2B             | 2B                        | Ultra-lightweight, for minimal hardware, simple queries only                           |
 
 Quantization shrinks AI models so they use less memory and run much faster, especially on regular laptops and phones. For power users, this means you can run large language models locally, get faster responses, and use less hardware resources without needing a powerful GPU.
 
