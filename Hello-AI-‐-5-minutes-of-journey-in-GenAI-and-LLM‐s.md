@@ -35,20 +35,22 @@
 
 **Available major models by size**
 
-| Model Name           | Parameters (B = Billion)   | Summary of Size Differences                                                           | On-Prem (Self-Hosted) |
-|----------------------|---------------------------|---------------------------------------------------------------------------------------|-----------------------|
-| Llama 2 7B           | 7B                        | Smallest, fast, needs little RAM/VRAM, less accurate and less "smart" for complex tasks| Yes                   |
-| Llama 2 13B          | 13B                       | Medium, better language skills and reasoning, higher resource use                      | Yes                   |
-| Llama 2 70B          | 70B                       | Large, much better at nuanced tasks, requires high-end hardware                        | Yes                   |
-| Llama 3 8B           | 8B                        | Small, efficient, good for basic tasks and fast responses                              | Yes                   |
-| Llama 3 70B          | 70B                       | Large, state-of-the-art, more context and accuracy, high resource demands              | Yes                   |
-| Llama 4 Scout 17B    | 17B                       | Mid-large, strong performance, modern architecture, balances skill and efficiency      | Yes                   |
-| Mistral 7B           | 7B                        | Small, fast, efficient, good for quick/simple tasks                                    | Yes                   |
-| Mixtral 8x7B         | 46B total (Mixture)       | Uses multiple 7B experts, high performance, needs more RAM/VRAM                        | Yes                   |
-| Phi-3 Mini           | 3.8B                      | Very small, lightweight, good for simple queries                                       | Yes                   |
-| Gemma 2B             | 2B                        | Ultra-lightweight, for minimal hardware, simple queries only                           | Yes                   |
-| GPT-3.5              | ~13B*                     | Very capable, good for most tasks, only available via API/service                      | No                    |
-| GPT-4                | ~70B*                     | Highly capable, advanced reasoning, only available via API/service                     | No                    
+| Model Name           | Parameters (B = Billion)   | VRAM Needed (GB) | RAM Needed (GB) | Summary of Size Differences                                                           | On-Prem (Self-Hosted) |
+|----------------------|---------------------------|------------------|-----------------|---------------------------------------------------------------------------------------|-----------------------|
+| Llama 2 7B           | 7B                        | 5–8              | 8–12            | Smallest, fast, needs little RAM/VRAM, less accurate and less "smart" for complex tasks| Yes                   |
+| Llama 2 13B          | 13B                       | 10–14            | 16–24           | Medium, better language skills and reasoning, higher resource use                      | Yes                   |
+| Llama 2 70B          | 70B                       | 34–44            | 70–128          | Large, much better at nuanced tasks, requires high-end hardware                        | Yes                   |
+| Llama 3 8B           | 8B                        | 5–8              | 8–12            | Small, efficient, good for basic tasks and fast responses                              | Yes                   |
+| Llama 3 70B          | 70B                       | 34–44            | 70–128          | Large, state-of-the-art, more context and accuracy, high resource demands              | Yes                   |
+| Llama 4 Scout 17B    | 17B                       | 11–16            | 18–28           | Mid-large, strong performance, modern architecture, balances skill and efficiency      | Yes                   |
+| Mistral 7B           | 7B                        | 5–8              | 8–12            | Small, fast, efficient, good for quick/simple tasks                                    | Yes                   |
+| Mixtral 8x7B         | 46B total (Mixture)       | 20–28            | 40–64           | Uses multiple 7B experts, high performance, needs more RAM/VRAM                        | Yes                   |
+| Phi-3 Mini           | 3.8B                      | 3–4              | 6–8             | Very small, lightweight, good for simple queries                                       | Yes                   |
+| Gemma 2B             | 2B                        | 2–3              | 4–6             | Ultra-lightweight, for minimal hardware, simple queries only                           | Yes                   |
+| GPT-3.5              | ~13B*                     | Not applicable   | Not applicable  | Very capable, good for most tasks, only available via API/service                      | No                    |
+| GPT-4                | ~70B*                     | Not applicable   | Not applicable  | Highly capable, advanced reasoning, only available via API/service                     | No                    |
+
+*Parameter counts for GPT-3.5 and GPT-4 are not official; they are estimated for comparison purposes.
 
 **Notes:**
 - "Yes" under On-Prem means you can run the model on your own hardware with enough resources (usually with GGUF, PyTorch, or similar formats).
@@ -68,6 +70,8 @@
 Quantized GGUF models unlock advanced AI capabilities for everyone, enabling fast, local inference on regular hardware and reducing dependency on expensive GPUs.
 
 AI models require both VRAM (GPU memory) and RAM (system memory), and these are separate resources with different limits on most computers. When running a large language model (like Llama 2 13B), the model and its data must fit into VRAM for fast GPU inference, while RAM is used for loading the model and managing system tasks. For example, a quantized Llama 2 13B model in GGUF format might need 10–14GB VRAM and 16–24GB RAM. If either memory type is insufficient, the model may not run or will run much slower, often falling back to CPU-only processing. Quantization and efficient formats like GGUF help reduce these requirements, making powerful models accessible on consumer hardware.
+
+
 
 
 2. llama_cpp 
