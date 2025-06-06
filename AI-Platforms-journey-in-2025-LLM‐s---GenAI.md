@@ -113,7 +113,7 @@ Download and Install from https://ollama.com/download - available now also on Wi
             generate_response(prompt)
 
 ```
-
+[View full Ollama client SDK on GitHub](https://github.com/mazsola2k/genaiprompt/blob/main/ollama-mistral.py)
 
 
 2. llama_cpp 
