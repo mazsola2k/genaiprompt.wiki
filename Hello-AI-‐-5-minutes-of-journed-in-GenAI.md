@@ -52,7 +52,8 @@
 - "Yes" under On-Prem means you can run the model on your own hardware with enough resources (usually with GGUF, PyTorch, or similar formats).
 *Parameter counts for GPT are not official; they are estimated for comparison purposes.   
 
-Bottleneck - VRAM:
+**Bottleneck - Video RAM**
+
 Quantization shrinks AI models so they use less memory and run much faster, especially on regular laptops and phones. For power users, this means you can run large language models locally, get faster responses, and use less hardware resources without needing a powerful GPU.
 
 2. llama_cpp 
