@@ -21,7 +21,7 @@
 | Model Download/Sharing   | HuggingFace Hub              | Manual/3rd party repos      | Built-in (like Docker)       |
 | Multi-modal Support      | Yes (audio, vision, etc.)    | No (text only)              | No (text only)               |
 
-Available by Platforms
+**Available by Platforms**
 
 | Implementation           | Windows | macOS   | Linux   | Notes                                                                                                 |
 |--------------------------|---------|---------|---------|-------------------------------------------------------------------------------------------------------|
@@ -29,6 +29,7 @@ Available by Platforms
 | llama.cpp                |   Yes   |   Yes   |   Yes   | Native builds for all; best CPU support; Metal on macOS, CUDA on Linux, OpenCL/CUDA on Windows         |
 | Ollama                   |   Yes   |   Yes   |   Yes   | Official support for all three OSes; built-in model management and GPU acceleration (NVIDIA/Metal)     |
 
+**Available major models by size**
 
 | Model Name           | Parameters (B = Billion)   | Summary of Size Differences                                                           | On-Prem (Self-Hosted) |
 |----------------------|---------------------------|---------------------------------------------------------------------------------------|-----------------------|
