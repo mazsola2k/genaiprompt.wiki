@@ -89,7 +89,7 @@ Cloud AI APIs are best for production, scale, and up-to-date capabilities, but c
 
 ## More Restrictions - Licensing
 
-- **Meta (restr.):** Commercial use allowed with limits (e.g., not for >700M MAU or training competing LLMs); some sector and user restrictions.
+- **Meta (restr.):** Commercial use allowed with limits (e.g., not for >700M monthly users or training competing LLMs); some sector and user restrictions.
 - **DeepSeek:** Permissive, but blocks use by certain big companies and for training competitors.
 - **Apache-2.0:** Very permissive; requires attribution and license inclusion.
 - **MIT:** Highly permissive; requires attribution.
