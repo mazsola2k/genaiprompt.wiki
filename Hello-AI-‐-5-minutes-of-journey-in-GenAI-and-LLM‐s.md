@@ -83,10 +83,16 @@ AI models require both VRAM (GPU memory) and RAM (system memory), and these are 
 ## Bottleneck for Cloud is to train the models
 
 Major cloud AI models like OpenAI GPT, Google Gemini (Bard), and Amazon Bedrock do not allow direct user training or fine-tuning; only their providers can update the core models.
+
 Users can customize behaviors using prompt engineering, API parameters, or—in some cases—limited “customization” tools, but this is not true training.
+
+### Solution:open-source models through local tools
+
 True training and fine-tuning are supported for open-source models (like Llama, Mistral, Mixtral) via platforms such as HuggingFace or local tools (llama.cpp, Ollama).
 For advanced, tailored AI solutions, organizations should use open models or cloud platforms that explicitly support bring-your-own-model (BYOM) and user-level training.
+
 Cloud AI APIs are best for production, scale, and up-to-date capabilities, but come with restrictions on customization and data privacy.
+
 
 2. llama_cpp 
 
