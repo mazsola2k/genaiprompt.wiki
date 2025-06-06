@@ -51,7 +51,7 @@
 
 *Parameter counts for GPT are not official; they are estimated for comparison purposes.   
 
-## Summary: Bottleneck – Video RAM & Model Quantization
+## Summary: Bottleneck – Video RAM & RAM
 
 **VRAM bottleneck** happens when your GPU doesn’t have enough memory to load and run large AI models efficiently. This limits the size and speed of models you can use, especially for deep learning and large language models.
 
@@ -60,16 +60,12 @@
 - **Quantization** shrinks AI models by reducing numerical precision (e.g., from 16-bit to 4-bit), drastically lowering memory use.
 - This allows large models to run on standard laptops, desktops, and even some mobile devices—no need for powerful GPUs.
 - **GGUF** is a modern, efficient file format tailored for quantized models and is supported by tools like `llama.cpp`.
-
-### Typical Workflow
-
-1. Start with a large model (e.g., in PyTorch/Safetensors format).
-2. Convert and quantize it (e.g., with `llama.cpp` scripts) to GGUF format.
-3. The final GGUF file is much smaller and runs efficiently, with only minor quality trade-offs.
-
-### Outcome
-
+   The final GGUF file is much smaller and runs efficiently, with only minor quality trade-offs.
 Quantized GGUF models unlock advanced AI capabilities for everyone, enabling fast, local inference on regular hardware and reducing dependency on expensive GPUs.
+
+
+
+
 
 2. llama_cpp 
 
