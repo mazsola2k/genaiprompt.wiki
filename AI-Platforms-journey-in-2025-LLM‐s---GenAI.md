@@ -36,6 +36,7 @@
 | Llama 2 70B          | 70B            | 34–44     | 70–128   | Large, much better at nuanced tasks, requires high-end hardware                        | Yes     | Meta (restr.)|
 | Llama 3 8B           | 8B             | 5–8       | 8–12     | Small, efficient, good for basic tasks and fast responses                              | Yes     | Meta (restr.)|
 | Llama 3 70B          | 70B            | 34–44     | 70–128   | Large, state-of-the-art, more context and accuracy, high resource demands              | Yes     | Meta (restr.)|
+| Llama 3.1 405B       | 405B           | 180–220   | 400–700  | Extremely large, SOTA reasoning, needs cluster-scale hardware                          | Yes     | Meta (restr.)|
 | Llama 4 Scout 17B    | 17B            | 11–16     | 18–28    | Mid-large, strong performance, modern architecture, balances skill and efficiency      | Yes     | Meta (restr.)|
 | Mistral 7B           | 7B             | 5–8       | 8–12     | Small, fast, efficient, good for quick/simple tasks                                    | Yes     | Apache-2.0   |
 | Mixtral 8x7B         | 46B (Mixture)  | 20–28     | 40–64    | Uses multiple 7B experts, high performance, needs more RAM/VRAM                        | Yes     | Apache-2.0   |
@@ -45,6 +46,7 @@
 | Gemma 2B             | 2B             | 2–3       | 4–6      | Ultra-lightweight, for minimal hardware, simple queries only                           | Yes     | Apache-2.0   |
 | GPT-3.5              | ~13B*          | N/A       | N/A      | Very capable, good for most tasks, only available via API/service                      | No      | Proprietary  |
 | GPT-4                | ~70B*          | N/A       | N/A      | Highly capable, advanced reasoning, only available via API/service                     | No      | Proprietary  |
+
 
 *Estimated parameter counts for GPT-3.5 and GPT-4; actual numbers are not disclosed by OpenAI.
 
