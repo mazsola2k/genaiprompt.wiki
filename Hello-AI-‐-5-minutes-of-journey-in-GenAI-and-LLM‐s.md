@@ -50,6 +50,20 @@
 | GPT-3.5              | ~13B*                     | Not applicable   | Not applicable  | Very capable, good for most tasks, only available via API/service                      | No                    |
 | GPT-4                | ~70B*                     | Not applicable   | Not applicable  | Highly capable, advanced reasoning, only available via API/service                     | No                    |
 
+
+| Feature                | OpenAI GPT (API)       | Google Gemini (ex-Bard) | Amazon Bedrock (AI)     | HuggingFace            | llama.cpp             | Ollama                |
+|------------------------|------------------------|-------------------------|-------------------------|------------------------|-----------------------|-----------------------|
+| Provider/Infra         | OpenAI (Azure, AWS)    | Google Cloud            | AWS                     | Community/Cloud/Local  | Local (C/C++)         | Local (Go, wraps llama.cpp) |
+| Language               | REST, Python, JS, etc. | REST, Python, JS, etc.  | REST, Python, JS, etc.  | Python (PyTorch, TF)   | C/C++                 | Go                    |
+| Model Format           | Proprietary            | Proprietary             | Proprietary (Titan, Claude, etc.) | PyTorch, Safetensors, etc. | GGUF/GGML             | GGUF                  |
+| Training/Fine-tuning   | No (API only)          | No (API only)           | No (API only)           | Yes                    | No                    | No                    |
+| Inference              | Cloud only             | Cloud only              | Cloud only              | GPU/CPU (flexible)     | CPU (main), some GPU  | CPU (main), some GPU  |
+| Quantization           | No                     | No                      | No                      | Some support           | Full, custom (2–8 bit)| Full, via llama.cpp   |
+| API/Integration        | REST API, SDKs         | REST API, SDKs          | REST API, SDKs          | Python API             | C++ API, CLI          | REST API, CLI         |
+| Typical Use            | SaaS, production apps  | SaaS, production apps   | SaaS, production apps   | R&D, prod, cloud/local | Desktop, edge         | Local/private, easy   |
+| Model Download/Sharing | Not allowed            | Not allowed             | Not allowed             | HuggingFace Hub        | Manual/3rd party repos| Built-in (like Docker)|
+| Multi-modal Support    | Yes (GPT-4o, etc.)     | Yes                     | Some                    | Yes (audio, vision, etc.) | No (text only)        | No (text only)        |
+
 *Parameter counts for GPT-3.5 and GPT-4 are not official; they are estimated for comparison purposes.
 
 **Notes:**
