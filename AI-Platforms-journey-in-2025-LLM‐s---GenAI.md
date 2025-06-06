@@ -37,22 +37,30 @@
 
 **Available major models by size**
 
-| Model Name           | Parameters (B = Billion)   | VRAM Needed (GB) | RAM Needed (GB) | Summary of Size Differences                                                           | On-Prem (Self-Hosted) |
-|----------------------|---------------------------|------------------|-----------------|---------------------------------------------------------------------------------------|-----------------------|
-| Llama 2 7B           | 7B                        | 5–8              | 8–12            | Smallest, fast, needs little RAM/VRAM, less accurate and less "smart" for complex tasks| Yes                   |
-| Llama 2 13B          | 13B                       | 10–14            | 16–24           | Medium, better language skills and reasoning, higher resource use                      | Yes                   |
-| Llama 2 70B          | 70B                       | 34–44            | 70–128          | Large, much better at nuanced tasks, requires high-end hardware                        | Yes                   |
-| Llama 3 8B           | 8B                        | 5–8              | 8–12            | Small, efficient, good for basic tasks and fast responses                              | Yes                   |
-| Llama 3 70B          | 70B                       | 34–44            | 70–128          | Large, state-of-the-art, more context and accuracy, high resource demands              | Yes                   |
-| Llama 4 Scout 17B    | 17B                       | 11–16            | 18–28           | Mid-large, strong performance, modern architecture, balances skill and efficiency      | Yes                   |
-| Mistral 7B           | 7B                        | 5–8              | 8–12            | Small, fast, efficient, good for quick/simple tasks                                    | Yes                   |
-| Mixtral 8x7B         | 46B total (Mixture)       | 20–28            | 40–64           | Uses multiple 7B experts, high performance, needs more RAM/VRAM                        | Yes                   |
-| DeepSeek 7B          | 7B                        | 5–8              | 8–12            | Small, efficient, strong at code and reasoning for its size                            | Yes                   |
-| DeepSeek 67B         | 67B                       | 32–42            | 64–112          | Large, excels at coding and complex tasks, high-end hardware required                  | Yes                   |
-| Phi-3 Mini           | 3.8B                      | 3–4              | 6–8             | Very small, lightweight, good for simple queries                                       | Yes                   |
-| Gemma 2B             | 2B                        | 2–3              | 4–6             | Ultra-lightweight, for minimal hardware, simple queries only                           | Yes                   |
-| GPT-3.5              | ~13B*                     | Not applicable   | Not applicable  | Very capable, good for most tasks, only available via API/service                      | No                    |
-| GPT-4                | ~70B*                     | Not applicable   | Not applicable  | Highly capable, advanced reasoning, only available via API/service                     | No                    |
+| Model Name           | Parameters (B = Billion)   | VRAM Needed (GB) | RAM Needed (GB) | Summary of Size Differences                                                           | On-Prem (Self-Hosted) | License                                               |
+|----------------------|---------------------------|------------------|-----------------|---------------------------------------------------------------------------------------|-----------------------|-------------------------------------------------------|
+| Llama 2 7B           | 7B                        | 5–8              | 8–12            | Smallest, fast, needs little RAM/VRAM, less accurate and less "smart" for complex tasks| Yes                   | Meta AI Custom (commercial with restrictions)         |
+| Llama 2 13B          | 13B                       | 10–14            | 16–24           | Medium, better language skills and reasoning, higher resource use                      | Yes                   | Meta AI Custom (commercial with restrictions)         |
+| Llama 2 70B          | 70B                       | 34–44            | 70–128          | Large, much better at nuanced tasks, requires high-end hardware                        | Yes                   | Meta AI Custom (commercial with restrictions)         |
+| Llama 3 8B           | 8B                        | 5–8              | 8–12            | Small, efficient, good for basic tasks and fast responses                              | Yes                   | Meta AI Custom (commercial with restrictions)         |
+| Llama 3 70B          | 70B                       | 34–44            | 70–128          | Large, state-of-the-art, more context and accuracy, high resource demands              | Yes                   | Meta AI Custom (commercial with restrictions)         |
+| Llama 4 Scout 17B    | 17B                       | 11–16            | 18–28           | Mid-large, strong performance, modern architecture, balances skill and efficiency      | Yes                   | Meta AI Custom (commercial with restrictions)         |
+| Mistral 7B           | 7B                        | 5–8              | 8–12            | Small, fast, efficient, good for quick/simple tasks                                    | Yes                   | Apache 2.0                                            |
+| Mixtral 8x7B         | 46B total (Mixture)       | 20–28            | 40–64           | Uses multiple 7B experts, high performance, needs more RAM/VRAM                        | Yes                   | Apache 2.0                                            |
+| DeepSeek 7B          | 7B                        | 5–8              | 8–12            | Small, efficient, strong at code and reasoning for its size                            | Yes                   | DeepSeek Open Model License (permissive, some limits) |
+| DeepSeek 67B         | 67B                       | 32–42            | 64–112          | Large, excels at coding and complex tasks, high-end hardware required                  | Yes                   | DeepSeek Open Model License (permissive, some limits) |
+| Phi-3 Mini           | 3.8B                      | 3–4              | 6–8             | Very small, lightweight, good for simple queries                                       | Yes                   | MIT                                                   |
+| Gemma 2B             | 2B                        | 2–3              | 4–6             | Ultra-lightweight, for minimal hardware, simple queries only                           | Yes                   | Apache 2.0                                            |
+| GPT-3.5              | ~13B*                     | Not applicable   | Not applicable  | Very capable, good for most tasks, only available via API/service                      | No                    | Proprietary (OpenAI, API only)                        |
+| GPT-4                | ~70B*                     | Not applicable   | Not applicable  | Highly capable, advanced reasoning, only available via API/service                     | No                    | Proprietary (OpenAI, API only)                        |
+
+*Estimated parameter counts for GPT-3.5 and GPT-4; actual numbers are not disclosed by OpenAI.
+
+**Notes:**  
+- Meta AI Custom License: allows commercial use but has restrictions for certain high-scale or competitive uses.
+- DeepSeek Open Model License: permissive for most uses but restricts use by large tech companies and for training competing models.
+- Apache 2.0 and MIT: permissive open-source licenses.
+- Proprietary: only usable via API/service, no model downloading or self-hosting.
 
 *Parameter counts for GPT-3.5 and GPT-4 are not official; they are estimated for comparison purposes.
 
@@ -92,6 +100,15 @@ True training and fine-tuning are supported for open-source models (like Llama, 
 For advanced, tailored AI solutions, organizations should use open models or cloud platforms that explicitly support bring-your-own-model (BYOM) and user-level training.
 
 Cloud AI APIs are best for production, scale, and up-to-date capabilities, but come with restrictions on customization and data privacy.
+
+## Try Ollama on your favourite OS
+
+Download and Install from https://ollama.com/download - available now also on Windows!
+
+
+
+
+
 
 
 2. llama_cpp 
