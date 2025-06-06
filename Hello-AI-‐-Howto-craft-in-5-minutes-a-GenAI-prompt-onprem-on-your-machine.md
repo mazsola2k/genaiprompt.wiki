@@ -1,4 +1,24 @@
-You have two major path-s on this journey:
+Onprem overview:
+
+| Feature                  | HuggingFace Transformers      | llama.cpp                   | Ollama                       |
+|--------------------------|------------------------------|-----------------------------|------------------------------|
+| Language                 | Python (PyTorch, TensorFlow) | C/C++                       | Go (wraps llama.cpp)         |
+| Model Format             | PyTorch, Safetensors, etc.   | GGUF/GGML                   | GGUF                         |
+| Training/Fine-tuning     | Yes                          | No                          | No                           |
+| Inference                | GPU/CPU (flexible)           | CPU (main), some GPU        | CPU (main), some GPU         |
+| Quantization             | Some support                 | Full, custom (2-8 bit)      | Full, via llama.cpp          |
+| API/Integration          | Python API                   | C++ API, CLI                | REST API, CLI                |
+| Typical Use              | R&D, production, cloud       | Desktop/mobile, edge        | Local/private, easy use      |
+| Model Download/Sharing   | HuggingFace Hub              | Manual/3rd party repos      | Built-in (like Docker)       |
+| Multi-modal Support      | Yes (audio, vision, etc.)    | No (text only)              | No (text only)               |
+
+By platforms:
+
+| Implementation           | Windows | macOS   | Linux   | Notes                                                                                                 |
+|--------------------------|---------|---------|---------|-------------------------------------------------------------------------------------------------------|
+| HuggingFace Transformers |   Yes   |   Yes   |   Yes   | Python-based; requires Python, PyTorch/TensorFlow/JAX; GPU via CUDA (Win/Linux), Metal (macOS)         |
+| llama.cpp                |   Yes   |   Yes   |   Yes   | Native builds for all; best CPU support; Metal on macOS, CUDA on Linux, OpenCL/CUDA on Windows         |
+| Ollama                   |   Yes   |   Yes   |   Yes   | Official support for all three OSes; built-in model management and GPU acceleration (NVIDIA/Metal)     |
 
 1. If you have a decent nVidia based GPU in your machine 12+ or 24+ Gigs of ram - go with for example transformers and hugginface implementation
 
