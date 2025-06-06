@@ -29,29 +29,36 @@ Available by Platforms
 | llama.cpp                |   Yes   |   Yes   |   Yes   | Native builds for all; best CPU support; Metal on macOS, CUDA on Linux, OpenCL/CUDA on Windows         |
 | Ollama                   |   Yes   |   Yes   |   Yes   | Official support for all three OSes; built-in model management and GPU acceleration (NVIDIA/Metal)     |
 
-1. If you have a decent nVidia based GPU in your machine 12+ or 24+ Gigs of ram - go with for example transformers and hugginface implementation
 
-| Model                      | Size       | GPU RAM      | CPU RAM       | Speed  | Notes                          |
-| tinybert                   | ~50 MB     | 1-2 GB       | 2-4 GB        | *****  | Very small, mobile-friendly    |
-| distilbert-base-uncased    | ~250 MB    | 2-4 GB       | 4-8 GB        | ****   | Compressed BERT baseline       |
-| bert-base-uncased          | ~420 MB    | 4-6 GB       | 8-12 GB       | ***    | Classic BERT base              |
-| roberta-base               | ~480 MB    | 4-6 GB       | 8-12 GB       | ***    | Robust BERT variant            |
-| albert-base-v2             | ~45 MB     | 2-4 GB       | 4-8 GB        | ****   | Parameter-efficient BERT       |
-| electra-base-discriminator | ~420 MB    | 4-6 GB       | 8-12 GB       | ***    | Efficient pretraining method   |
-| distilgpt2                 | ~500 MB    | 4-6 GB       | 8-12 GB       | ***    | Small GPT2 variant             |
-| gpt2                       | ~500 MB    | 4-8 GB       | 8-16 GB       | **     | Popular autoregressive model   |
-| bart-base                  | ~560 MB    | 6-8 GB       | 12-16 GB      | **     | Seq2seq Transformer            |
-| t5-small                   | ~242 MB    | 4-6 GB       | 8-12 GB       | ****   | Small multitask T5             |
-| t5-base                    | ~892 MB    | 8-12 GB      | 16-24 GB      | **     | Versatile seq2seq              |
-| bloom-560m                 | ~2 GB      | 6-8 GB       | 12-16 GB      | ***    | Bloom smaller variant          |
-| bloom-1b3                  | ~3.1 GB    | 8-12 GB      | 16-24 GB      | **     | Bloom medium size              |
-| llama-1 7B                 | ~13 GB     | 10-12 GB     | 20-32 GB      | **     | LLaMA v1                      |
-| llama-2 7B                 | ~13 GB     | 10-12 GB     | 20-32 GB      | **     | LLaMA v2                      |
-| llama-2 13B                | ~27 GB     | 20-24 GB     | 32-48 GB      | *      | LLaMA v2 large                |
-| llama-3 7B                 | ~14 GB     | 10-12 GB     | 20-32 GB      | **     | LLaMA v3                      |
-| llama-3 13B                | ~27 GB     | 20-24 GB     | 32-48 GB      | *      | LLaMA v3 large                |
-| llama-4 scout 17B          | ~26 GB     | 18-20 GB     | 32-48 GB      | *      | LLaMA 4 Scout 17B             |
-| llama-4 70B                | ~67 GB     | 40-48 GB     | 64+ GB        |        | LLaMA 4 full size             |
++--------------------+---------+--------+--------------------+---------------------+---------------------+
+| Model Name         | VRAM    | RAM    | Purpose            | HuggingFace         | GGUF                |
++--------------------+---------+--------+--------------------+---------------------+---------------------+
+| Llama-2 7B         | 8 GB    | 16 GB  | General LLM        | Yes                 | Yes                 |
+| Llama-2 13B        | 16 GB   | 24 GB  | General LLM        | Yes                 | Yes                 |
+| Llama-2 70B        | 48 GB   | 128 GB | General LLM        | Yes                 | Yes                 |
+| Llama-3 8B         | 8 GB    | 16 GB  | General LLM        | Yes                 | Yes                 |
+| Llama-3 70B        | 48 GB   | 128 GB | General LLM        | Yes                 | Yes                 |
+| Llama-4 8B         | 8 GB    | 16 GB  | General LLM        | Yes                 | Yes                 |
+| Llama-4 70B        | 48 GB   | 128 GB | General LLM        | Yes                 | Yes                 |
+| Llama-4 110B       | 70 GB   | 200 GB | General LLM        | Yes                 | Yes                 |
+| Mistral 7B         | 8 GB    | 16 GB  | General LLM        | Yes                 | Yes                 |
+| Mixtral 8x7B       | 32 GB   | 64 GB  | General LLM        | Yes                 | Yes                 |
+| Phi-3 Mini         | 4 GB    | 8 GB   | General LLM        | Yes                 | Yes                 |
+| Phi-3 Medium       | 16 GB   | 24 GB  | General LLM        | Yes                 | Yes                 |
+| GPT-2 (XL, 1.5B)   | 4 GB    | 8 GB   | General LLM        | Yes                 | Yes                 |
+| GPT-3 (175B)       | 350 GB  | 800 GB | General LLM        | No (API only)       | No                  |
+| GPT-4 (various)    | API     | API    | General LLM        | No (API only)       | No                  |
+| Falcon 7B          | 8 GB    | 16 GB  | General LLM        | Yes                 | Yes                 |
+| Falcon 40B         | 40 GB   | 96 GB  | General LLM        | Yes                 | Yes                 |
+| Gemma 2B           | 4 GB    | 8 GB   | General LLM        | Yes                 | Yes                 |
+| Gemma 7B           | 8 GB    | 16 GB  | General LLM        | Yes                 | Yes                 |
+| Qwen2 7B           | 8 GB    | 16 GB  | General LLM        | Yes                 | Yes                 |
+| Qwen2 72B          | 48 GB   | 128 GB | General LLM        | Yes                 | Yes                 |
+| Stable Diffusion   | 6-8 GB  | 16 GB  | Image Generation   | Yes                 | Some variants       |
+| SDXL               | 16 GB   | 24 GB  | Image Generation   | Yes                 | Some variants       |
+| Whisper (large)    | 10 GB   | 12 GB  | Speech-to-Text     | Yes                 | Yes                 |
+| Bark               | 8 GB    | 16 GB  | Text-to-Speech     | Yes                 | Yes                 |
++--------------------+---------+--------+--------------------+---------------------+---------------------+
 
 
 Quantization shrinks AI models so they use less memory and run much faster, especially on regular laptops and phones. For power users, this means you can run large language models locally, get faster responses, and use less hardware resources without needing a powerful GPU.
