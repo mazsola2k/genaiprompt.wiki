@@ -99,6 +99,8 @@ Cloud AI APIs are best for production, scale, and up-to-date capabilities, but c
 
 Download and Install from https://ollama.com/download - available now also on Windows!
 
+<img width="379" alt="image" src="https://github.com/user-attachments/assets/7129e27a-864c-4cec-b5e3-00297bc3cb1f" />
+
 
 
 
