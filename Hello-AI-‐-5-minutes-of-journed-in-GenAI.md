@@ -46,17 +46,13 @@
 | GPT-3.5              | ~13B*                     | Very capable, good for most tasks, only available via API/service                      | No                    |
 | GPT-4                | ~70B*                     | Highly capable, advanced reasoning, only available via API/service                     | No                    |
 
-*Parameter counts for GPT-3.5 and GPT-4 are not official; they are estimated for comparison purposes.          |
-
-*Parameter counts for GPT-3.5 and GPT-4 are not official; they are estimated for comparison purposes.
+       |
 
 **Notes:**
 - "Yes" under On-Prem means you can run the model on your own hardware with enough resources (usually with GGUF, PyTorch, or similar formats).
-- Cloud providers listed typically offer GPU-backed inference endpoints and/or managed deployments.
-- Replicate and RunPod are popular for model hosting with GPU access; AWS, Azure, and Google Cloud offer both managed and custom deployment options for many open models.
+*Parameter counts for GPT are not official; they are estimated for comparison purposes.   
 
-*Parameter counts for GPT-3.5 and GPT-4 are not official; they are estimated for comparison purposes.
-
+Bottleneck - VRAM:
 Quantization shrinks AI models so they use less memory and run much faster, especially on regular laptops and phones. For power users, this means you can run large language models locally, get faster responses, and use less hardware resources without needing a powerful GPU.
 
 2. llama_cpp 
