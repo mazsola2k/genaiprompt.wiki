@@ -47,12 +47,12 @@
 | Llama 4 Scout 17B    | 17B                       | 11–16            | 18–28           | Mid-large, strong performance, modern architecture, balances skill and efficiency      | Yes                   |
 | Mistral 7B           | 7B                        | 5–8              | 8–12            | Small, fast, efficient, good for quick/simple tasks                                    | Yes                   |
 | Mixtral 8x7B         | 46B total (Mixture)       | 20–28            | 40–64           | Uses multiple 7B experts, high performance, needs more RAM/VRAM                        | Yes                   |
+| DeepSeek 7B          | 7B                        | 5–8              | 8–12            | Small, efficient, strong at code and reasoning for its size                            | Yes                   |
+| DeepSeek 67B         | 67B                       | 32–42            | 64–112          | Large, excels at coding and complex tasks, high-end hardware required                  | Yes                   |
 | Phi-3 Mini           | 3.8B                      | 3–4              | 6–8             | Very small, lightweight, good for simple queries                                       | Yes                   |
 | Gemma 2B             | 2B                        | 2–3              | 4–6             | Ultra-lightweight, for minimal hardware, simple queries only                           | Yes                   |
 | GPT-3.5              | ~13B*                     | Not applicable   | Not applicable  | Very capable, good for most tasks, only available via API/service                      | No                    |
 | GPT-4                | ~70B*                     | Not applicable   | Not applicable  | Highly capable, advanced reasoning, only available via API/service                     | No                    |
-
-
 
 *Parameter counts for GPT-3.5 and GPT-4 are not official; they are estimated for comparison purposes.
 
