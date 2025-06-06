@@ -52,25 +52,25 @@
 - "Yes" under On-Prem means you can run the model on your own hardware with enough resources (usually with GGUF, PyTorch, or similar formats).
 *Parameter counts for GPT are not official; they are estimated for comparison purposes.   
 
-**Bottleneck - Video RAM / RAM**
-Memory available on a GPU (graphics card) used to store and process data for high-speed parallel operations. When running deep learning models, especially large ones, VRAM is a crucial resource.
+## Summary: Bottleneck – Video RAM & Model Quantization
 
-**Solution:**
+**VRAM bottleneck** happens when your GPU doesn’t have enough memory to load and run large AI models efficiently. This limits the size and speed of models you can use, especially for deep learning and large language models.
 
-Quantization shrinks AI models so they use less memory and run much faster, especially on regular laptops and phones. For power users, this means you can run large language models locally, get faster responses, and use less hardware resources without needing a powerful GPU.
+### Solution: Model Quantization
 
-Model shrinking refers to reducing the size of large language models by quantization, which lowers the precision of the weights (e.g., from 16-bit floats to 4-bit integers).
+- **Quantization** shrinks AI models by reducing numerical precision (e.g., from 16-bit to 4-bit), drastically lowering memory use.
+- This allows large models to run on standard laptops, desktops, and even some mobile devices—no need for powerful GPUs.
+- **GGUF** is a modern, efficient file format tailored for quantized models and is supported by tools like `llama.cpp`.
 
-Quantization significantly decreases model disk size and RAM/VRAM requirements, making it feasible to run advanced models on consumer hardware (CPUs or GPUs with limited memory).
-GGUF is a modern, efficient file format designed for quantized language models, widely supported by tools like llama.cpp and compatible frontends.
+### Typical Workflow
 
-Process:
-Start with a large model in PyTorch/Safetensors format.
-Convert and quantize it to GGUF using tools (e.g., llama.cpp conversion scripts).
-The resulting GGUF file is much smaller and can be run efficiently, with only a minor trade-off in output quality.
+1. Start with a large model (e.g., in PyTorch/Safetensors format).
+2. Convert and quantize it (e.g., with `llama.cpp` scripts) to GGUF format.
+3. The final GGUF file is much smaller and runs efficiently, with only minor quality trade-offs.
 
-Outcome:
-Quantized GGUF models enable powerful AI capabilities on standard laptops and desktops, democratizing access to advanced language models.
+### Outcome
+
+Quantized GGUF models unlock advanced AI capabilities for everyone, enabling fast, local inference on regular hardware and reducing dependency on expensive GPUs.
 
 2. llama_cpp 
 
