@@ -48,6 +48,7 @@
 
 **Notes:**
 - "Yes" under On-Prem means you can run the model on your own hardware with enough resources (usually with GGUF, PyTorch, or similar formats).
+
 *Parameter counts for GPT are not official; they are estimated for comparison purposes.   
 
 ## Summary: Bottleneck – Video RAM & Model Quantization
