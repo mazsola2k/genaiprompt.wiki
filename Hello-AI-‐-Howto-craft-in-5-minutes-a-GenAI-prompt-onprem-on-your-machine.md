@@ -1,5 +1,6 @@
-Onprem overview:
+Overview about major GenAI solutions:
 
+```bash
 | Feature                  | HuggingFace Transformers      | llama.cpp                   | Ollama                       |
 |--------------------------|------------------------------|-----------------------------|------------------------------|
 | Language                 | Python (PyTorch, TensorFlow) | C/C++                       | Go (wraps llama.cpp)         |
@@ -11,14 +12,17 @@ Onprem overview:
 | Typical Use              | R&D, production, cloud       | Desktop/mobile, edge        | Local/private, easy use      |
 | Model Download/Sharing   | HuggingFace Hub              | Manual/3rd party repos      | Built-in (like Docker)       |
 | Multi-modal Support      | Yes (audio, vision, etc.)    | No (text only)              | No (text only)               |
+```
 
-By platforms:
+Available by Platforms
 
+```bash
 | Implementation           | Windows | macOS   | Linux   | Notes                                                                                                 |
 |--------------------------|---------|---------|---------|-------------------------------------------------------------------------------------------------------|
 | HuggingFace Transformers |   Yes   |   Yes   |   Yes   | Python-based; requires Python, PyTorch/TensorFlow/JAX; GPU via CUDA (Win/Linux), Metal (macOS)         |
 | llama.cpp                |   Yes   |   Yes   |   Yes   | Native builds for all; best CPU support; Metal on macOS, CUDA on Linux, OpenCL/CUDA on Windows         |
 | Ollama                   |   Yes   |   Yes   |   Yes   | Official support for all three OSes; built-in model management and GPU acceleration (NVIDIA/Metal)     |
+```
 
 1. If you have a decent nVidia based GPU in your machine 12+ or 24+ Gigs of ram - go with for example transformers and hugginface implementation
 
@@ -44,8 +48,6 @@ By platforms:
 | llama-3 13B                | ~27 GB     | 20-24 GB     | 32-48 GB      | *      | LLaMA v3 large                |
 | llama-4 scout 17B          | ~26 GB     | 18-20 GB     | 32-48 GB      | *      | LLaMA 4 Scout 17B             |
 | llama-4 70B                | ~67 GB     | 40-48 GB     | 64+ GB        |        | LLaMA 4 full size             |
-
-
 ```
 
 
