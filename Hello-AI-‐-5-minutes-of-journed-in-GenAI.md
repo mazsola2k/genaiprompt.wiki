@@ -9,7 +9,7 @@
 
 **Major platforms / implementation and libraries:**
 
-| Feature                  | HuggingFace Transformers      | llama.cpp                   | Ollama                       |
+| Feature                  | HuggingFace                  | llama.cpp                   | Ollama                       |
 |--------------------------|------------------------------|-----------------------------|------------------------------|
 | Language                 | Python (PyTorch, TensorFlow) | C/C++                       | Go (wraps llama.cpp)         |
 | Model Format             | PyTorch, Safetensors, etc.   | GGUF/GGML                   | GGUF                         |
