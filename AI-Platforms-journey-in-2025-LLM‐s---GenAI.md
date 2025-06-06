@@ -48,24 +48,6 @@
 | GPT-4                | ~70B*          | N/A       | N/A      | Highly capable, advanced reasoning, only available via API/service                     | No      | Proprietary  |
 | GPT-4.1              | ~70B*          | N/A       | N/A      | Most advanced GPT (as of 2024), improved reasoning, only via API/service               | No      | Proprietary  |
 
-*Approximate parameters; actual for GPT-3.5/4/4.1 are not public.
-
-**Legend:**  
-- Meta (restr.): Meta custom, commercial use allowed with restrictions  
-- DeepSeek: DeepSeek Open Model License (permissive, some limits)  
-- Apache-2.0: Permissive open-source  
-- MIT: Permissive open-source  
-- Proprietary: API/service only, not downloadable
-
-
-*Estimated parameter counts for GPT-3.5 and GPT-4; actual numbers are not disclosed by OpenAI.
-
-**Notes:**  
-- Meta AI Custom License: allows commercial use but has restrictions for certain high-scale or competitive uses.
-- DeepSeek Open Model License: permissive for most uses but restricts use by large tech companies and for training competing models.
-- Apache 2.0 and MIT: permissive open-source licenses.
-- Proprietary: only usable via API/service, no model downloading or self-hosting.
-
 *Parameter counts for GPT-3.5 and GPT-4 are not official; they are estimated for comparison purposes.
 
 **Notes:**
@@ -104,6 +86,14 @@ True training and fine-tuning are supported for open-source models (like Llama, 
 For advanced, tailored AI solutions, organizations should use open models or cloud platforms that explicitly support bring-your-own-model (BYOM) and user-level training.
 
 Cloud AI APIs are best for production, scale, and up-to-date capabilities, but come with restrictions on customization and data privacy.
+
+## More Restrictions - Licensing
+
+- **Meta (restr.):** Commercial use allowed with limits (e.g., not for >700M MAU or training competing LLMs); some sector and user restrictions.
+- **DeepSeek:** Permissive, but blocks use by certain big companies and for training competitors.
+- **Apache-2.0:** Very permissive; requires attribution and license inclusion.
+- **MIT:** Highly permissive; requires attribution.
+- **Proprietary:** API/service only; no download, modification, or self-host.
 
 ## Try Ollama on your favourite OS
 
