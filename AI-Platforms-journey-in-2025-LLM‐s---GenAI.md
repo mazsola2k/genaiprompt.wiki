@@ -97,13 +97,22 @@ Cloud AI APIs are best for production, scale, and up-to-date capabilities, but c
 
 ## Try Ollama on your favourite OS
 
+### Download
 Download and Install from https://ollama.com/download - available now also on Windows!
-
 <img width="379" alt="image" src="https://github.com/user-attachments/assets/7129e27a-864c-4cec-b5e3-00297bc3cb1f" />
 
+### Python Chatbot prompt script to interface with Ollama
 
+```python
+    print("Ollama Mistral CLI. Type your prompt and press Enter. Type 'exit' to quit.\n")
+    if ensure_model(OLLAMA_MODEL):
+        while True:
+            prompt = input("Prompt: ")
+            if prompt.strip().lower() == "exit":
+                break
+            generate_response(prompt)
 
-
+```
 
 
 
