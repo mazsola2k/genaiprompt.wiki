@@ -102,7 +102,7 @@ Download and Install from https://ollama.com/download - available now also on Wi
 <img width="379" alt="image" src="https://github.com/user-attachments/assets/7129e27a-864c-4cec-b5e3-00297bc3cb1f" />
 
 ### Python Chatbot prompt script to interface with Ollama
-[View full Ollama client SDK on GitHub](https://github.com/mazsola2k/genaiprompt/blob/main/ollama-mistral.py)
+[View Ollama Python client SDK on GitHub](https://github.com/mazsola2k/genaiprompt/blob/main/ollama-mistral.py)
 
 Key sections:
 
