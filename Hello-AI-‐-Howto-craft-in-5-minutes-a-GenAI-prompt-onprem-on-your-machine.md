@@ -60,7 +60,6 @@ Download the model. You have few options.
 
 GGUF/Ollama Model Efficiency Ranking (Light to Heavy)
 
-```bash
 | Model                     | Size    | GPU RAM | CPU RAM | Speed  | Notes                       |
 | phi3:mini (3.8B)          | 1.8 GB  | 4 GB    | 8 GB    | *****  | Very fast, low memory use   |
 | gemma:2b                  | 1.5 GB  | 4 GB    | 8 GB    | *****  | Great for small devices     |
@@ -75,7 +74,7 @@ GGUF/Ollama Model Efficiency Ranking (Light to Heavy)
 | llama4:scout (17B 6E)     | 67 GB   | 24 GB+  | 41 GB   | ***    | Newest MoE, fast-ish        |
 | llama4:maverick (70B+)    | 245 GB  | 64 GB+  | 128 GB  | *      | Massive, high-end only      |
 
-```
+
 
 If you have 67G space - go with llama4
 
