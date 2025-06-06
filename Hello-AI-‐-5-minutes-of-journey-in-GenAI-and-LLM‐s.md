@@ -48,7 +48,7 @@
 | Phi-3 Mini           | 3.8B                      | Very small, lightweight, good for simple queries                                       | Yes                   |
 | Gemma 2B             | 2B                        | Ultra-lightweight, for minimal hardware, simple queries only                           | Yes                   |
 | GPT-3.5              | ~13B*                     | Very capable, good for most tasks, only available via API/service                      | No                    |
-| GPT-4                | ~70B*                     | Highly capable, advanced reasoning, only available via API/service                     | No                    |
+| GPT-4                | ~70B*                     | Highly capable, advanced reasoning, only available via API/service                     | No                    
 
 **Notes:**
 - "Yes" under On-Prem means you can run the model on your own hardware with enough resources (usually with GGUF, PyTorch, or similar formats).
@@ -67,8 +67,7 @@
    The final GGUF file is much smaller and runs efficiently, with only minor quality trade-offs.
 Quantized GGUF models unlock advanced AI capabilities for everyone, enabling fast, local inference on regular hardware and reducing dependency on expensive GPUs.
 
-
-
+AI models require both VRAM (GPU memory) and RAM (system memory), and these are separate resources with different limits on most computers. When running a large language model (like Llama 2 13B), the model and its data must fit into VRAM for fast GPU inference, while RAM is used for loading the model and managing system tasks. For example, a quantized Llama 2 13B model in GGUF format might need 10–14GB VRAM and 16–24GB RAM. If either memory type is insufficient, the model may not run or will run much slower, often falling back to CPU-only processing. Quantization and efficient formats like GGUF help reduce these requirements, making powerful models accessible on consumer hardware.
 
 
 2. llama_cpp 
