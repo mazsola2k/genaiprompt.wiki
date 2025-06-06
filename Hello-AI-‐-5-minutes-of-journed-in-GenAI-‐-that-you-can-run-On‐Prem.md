@@ -30,18 +30,22 @@ Available by Platforms
 | Ollama                   |   Yes   |   Yes   |   Yes   | Official support for all three OSes; built-in model management and GPU acceleration (NVIDIA/Metal)     |
 
 
-| Model Name           | Parameters (B = Billion)   | Summary of Size Differences                                                           |
-|----------------------|---------------------------|---------------------------------------------------------------------------------------|
-| Llama 2 7B           | 7B                        | Smallest, fast, needs little RAM/VRAM, less accurate and less “smart” for complex tasks|
-| Llama 2 13B          | 13B                       | Medium, better language skills and reasoning, higher resource use                      |
-| Llama 2 70B          | 70B                       | Large, much better at nuanced tasks, requires high-end hardware                        |
-| Llama 3 8B           | 8B                        | Small, efficient, good for basic tasks and fast responses                              |
-| Llama 3 70B          | 70B                       | Large, state-of-the-art, more context and accuracy, high resource demands              |
-| Llama 4 Scout 17B    | 17B                       | Mid-large, strong performance, modern architecture, balances skill and efficiency      |
-| Mistral 7B           | 7B                        | Small, fast, efficient, good for quick/simple tasks                                    |
-| Mixtral 8x7B         | 46B total (Mixture)       | Uses multiple 7B experts, high performance, needs more RAM/VRAM                        |
-| Phi-3 Mini           | 3.8B                      | Very small, lightweight, good for simple queries                                       |
-| Gemma 2B             | 2B                        | Ultra-lightweight, for minimal hardware, simple queries only                           |
+| Model Name           | Parameters (B = Billion)   | Summary of Size Differences                                                           | On-Prem (Self-Hosted) | Cloud Service         |
+|----------------------|---------------------------|---------------------------------------------------------------------------------------|-----------------------|-----------------------|
+| Llama 2 7B           | 7B                        | Smallest, fast, needs little RAM/VRAM, less accurate and less “smart” for complex tasks| Yes                   | Some providers        |
+| Llama 2 13B          | 13B                       | Medium, better language skills and reasoning, higher resource use                      | Yes                   | Some providers        |
+| Llama 2 70B          | 70B                       | Large, much better at nuanced tasks, requires high-end hardware                        | Yes                   | Some providers        |
+| Llama 3 8B           | 8B                        | Small, efficient, good for basic tasks and fast responses                              | Yes                   | Some providers        |
+| Llama 3 70B          | 70B                       | Large, state-of-the-art, more context and accuracy, high resource demands              | Yes                   | Some providers        |
+| Llama 4 Scout 17B    | 17B                       | Mid-large, strong performance, modern architecture, balances skill and efficiency      | Yes                   | Some providers        |
+| Mistral 7B           | 7B                        | Small, fast, efficient, good for quick/simple tasks                                    | Yes                   | Some providers        |
+| Mixtral 8x7B         | 46B total (Mixture)       | Uses multiple 7B experts, high performance, needs more RAM/VRAM                        | Yes                   | Some providers        |
+| Phi-3 Mini           | 3.8B                      | Very small, lightweight, good for simple queries                                       | Yes                   | Some providers        |
+| Gemma 2B             | 2B                        | Ultra-lightweight, for minimal hardware, simple queries only                           | Yes                   | Some providers        |
+| GPT-3.5              | ~13B*                     | Very capable, good for most tasks, only available via API/service                      | No                    | Yes (OpenAI, Azure)   |
+| GPT-4                | ~70B*                     | Highly capable, advanced reasoning, only available via API/service                     | No                    | Yes (OpenAI, Azure)   |
+
+*Parameter counts for GPT-3.5 and GPT-4 are not official; they are estimated for comparison purposes.
 
 Quantization shrinks AI models so they use less memory and run much faster, especially on regular laptops and phones. For power users, this means you can run large language models locally, get faster responses, and use less hardware resources without needing a powerful GPU.
 
