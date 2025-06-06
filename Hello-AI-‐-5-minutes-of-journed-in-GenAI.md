@@ -54,6 +54,8 @@ Available by Platforms
 | llama-4 70B                | ~67 GB     | 40-48 GB     | 64+ GB        |        | LLaMA 4 full size             |
 
 
+Quantization shrinks AI models so they use less memory and run much faster, especially on regular laptops and phones. For power users, this means you can run large language models locally, get faster responses, and use less hardware resources without needing a powerful GPU.
+
 2. llama_cpp 
 
 <img width="1246" alt="image" src="https://github.com/user-attachments/assets/d4eef791-025e-4af7-b359-4e1d1c727d7a" />
