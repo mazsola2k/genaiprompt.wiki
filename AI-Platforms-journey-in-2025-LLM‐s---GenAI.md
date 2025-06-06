@@ -104,6 +104,17 @@ Download and Install from https://ollama.com/download - available now also on Wi
 ### Python Chatbot prompt script to interface with Ollama
 
 ```python
+OLLAMA_MODEL = "mistral"
+OLLAMA_URL = "http://localhost:11434"
+def ensure_model(model):
+```
+
+```python
+def generate_response(prompt):
+```
+
+```python
+if __name__ == "__main__":
     print("Ollama Mistral CLI. Type your prompt and press Enter. Type 'exit' to quit.\n")
     if ensure_model(OLLAMA_MODEL):
         while True:
