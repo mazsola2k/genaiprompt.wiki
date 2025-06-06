@@ -27,7 +27,7 @@
 | Multi-modal Support    | Yes (GPT-4o, etc.)     | Yes                     | Some                    | Yes (audio, vision, etc.) | No (text only)        | No (text only)        |
 
 
-**Onprem-s OS availability**
+**Onprem-s LLM-s Platforms**
 
 | Implementation           | Windows | macOS   | Linux   | Notes                                                                                                 |
 |--------------------------|---------|---------|---------|-------------------------------------------------------------------------------------------------------|
