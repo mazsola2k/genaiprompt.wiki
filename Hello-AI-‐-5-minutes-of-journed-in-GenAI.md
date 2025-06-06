@@ -56,6 +56,19 @@
 
 Quantization shrinks AI models so they use less memory and run much faster, especially on regular laptops and phones. For power users, this means you can run large language models locally, get faster responses, and use less hardware resources without needing a powerful GPU.
 
+Model shrinking refers to reducing the size of large language models by quantization, which lowers the precision of the weights (e.g., from 16-bit floats to 4-bit integers).
+
+Quantization significantly decreases model disk size and RAM/VRAM requirements, making it feasible to run advanced models on consumer hardware (CPUs or GPUs with limited memory).
+GGUF is a modern, efficient file format designed for quantized language models, widely supported by tools like llama.cpp and compatible frontends.
+
+Process:
+Start with a large model in PyTorch/Safetensors format.
+Convert and quantize it to GGUF using tools (e.g., llama.cpp conversion scripts).
+The resulting GGUF file is much smaller and can be run efficiently, with only a minor trade-off in output quality.
+
+Outcome:
+Quantized GGUF models enable powerful AI capabilities on standard laptops and desktops, democratizing access to advanced language models.
+
 2. llama_cpp 
 
 <img width="1246" alt="image" src="https://github.com/user-attachments/assets/d4eef791-025e-4af7-b359-4e1d1c727d7a" />
