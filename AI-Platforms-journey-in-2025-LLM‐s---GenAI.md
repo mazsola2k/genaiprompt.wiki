@@ -228,6 +228,36 @@ Version: 0.3.9
 Summary: Python bindings for the llama.cpp library
 Home-page: https://github.com/abetlen/llama-cpp-python
 ```
+
+### Python Chatbot prompt script with llama_cpp
+[Source of the llama-cpp-python samples](https://github.com/mazsola2k/genaiprompt/blob/main/llama_cpp-llama3-8b-gguf.py)
+
+### Key Sections
+```python
+llm = Llama(
+    model_path="./meta-llama-3-8b.Q4_K_M.gguf",  # Update to your downloaded file
+    n_ctx=4096,
+    n_gpu_layers=-1,  # Full GPU offload
+    verbose=False,
+)
+```
+
+```python
+while True:
+    prompt = input("\nEnter your prompt (or type 'exit' to quit):\n> ")
+    if prompt.strip().lower() == "exit":
+        break
+
+    print("Calculating response...", end="", flush=True)
+    start = time.time()
+    output = llm(
+        prompt,
+        max_tokens=256,
+        temperature=0.7,
+        top_p=0.95,
+    )
+```
+
 ### You good to go and test:
 
 ```yaml
