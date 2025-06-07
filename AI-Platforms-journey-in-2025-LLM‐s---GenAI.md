@@ -27,26 +27,29 @@
 | Multi-modal Support    | Yes (GPT-4o, etc.)     | Yes                     | Some                    | Yes (audio, vision, etc.) | No (text only)        | No (text only)        |
 
 
-**Onprem-s LLM-s Platforms**
+**Popular Models**
 
-| Model Name           | Parameters (B) | VRAM (GB) | RAM (GB) | Summary of Size Differences                                                           | On-Prem | License      |
-|----------------------|----------------|-----------|----------|---------------------------------------------------------------------------------------|---------|-------------|
-| Llama 2 7B           | 7B             | 5–8       | 8–12     | Smallest, fast, needs little RAM/VRAM, less accurate and less "smart" for complex tasks| Yes     | Meta (restr.)|
-| Llama 2 13B          | 13B            | 10–14     | 16–24    | Medium, better language skills and reasoning, higher resource use                      | Yes     | Meta (restr.)|
-| Llama 2 70B          | 70B            | 34–44     | 70–128   | Large, much better at nuanced tasks, requires high-end hardware                        | Yes     | Meta (restr.)|
-| Llama 3 8B           | 8B             | 5–8       | 8–12     | Small, efficient, good for basic tasks and fast responses                              | Yes     | Meta (restr.)|
-| Llama 3 70B          | 70B            | 34–44     | 70–128   | Large, state-of-the-art, more context and accuracy, high resource demands              | Yes     | Meta (restr.)|
-| Llama 3.1 405B       | 405B           | 180–220   | 400–700  | Extremely large, SOTA reasoning, needs cluster-scale hardware                          | Yes     | Meta (restr.)|
-| Llama 4 Scout 17B    | 17B            | 11–16     | 18–28    | Mid-large, strong performance, modern architecture, balances skill and efficiency      | Yes     | Meta (restr.)|
-| Mistral 7B           | 7B             | 5–8       | 8–12     | Small, fast, efficient, good for quick/simple tasks                                    | Yes     | Apache-2.0   |
-| Mixtral 8x7B         | 46B (Mixture)  | 20–28     | 40–64    | Uses multiple 7B experts, high performance, needs more RAM/VRAM                        | Yes     | Apache-2.0   |
-| DeepSeek 7B          | 7B             | 5–8       | 8–12     | Small, efficient, strong at code and reasoning for its size                            | Yes     | DeepSeek     |
-| DeepSeek 67B         | 67B            | 32–42     | 64–112   | Large, excels at coding and complex tasks, high-end hardware required                  | Yes     | DeepSeek     |
-| Phi-3 Mini           | 3.8B           | 3–4       | 6–8      | Very small, lightweight, good for simple queries                                       | Yes     | MIT          |
-| Gemma 2B             | 2B             | 2–3       | 4–6      | Ultra-lightweight, for minimal hardware, simple queries only                           | Yes     | Apache-2.0   |
-| GPT-3.5              | ~13B*          | N/A       | N/A      | Very capable, good for most tasks, only available via API/service                      | No      | Proprietary  |
-| GPT-4                | ~70B*          | N/A       | N/A      | Highly capable, advanced reasoning, only available via API/service                     | No      | Proprietary  |
-| GPT-4.1              | ~70B*          | N/A       | N/A      | Most advanced GPT (as of 2024), improved reasoning, only via API/service               | No      | Proprietary  |
+| Model Name           | Parameters (B) | VRAM (GB) | RAM (GB) | Summary of Size Differences                                                     | On-Prem | License         |
+|----------------------|----------------|-----------|----------|---------------------------------------------------------------------------------|---------|-----------------|
+| TinyLlama 1.1B       | 1.1B           | 1         | 2        | Extremely small, ultra-lightweight, for edge devices and minimal hardware        | Yes     | Apache-2.0      |
+| Gemma 2B             | 2B             | 2         | 5        | Ultra-lightweight, for minimal hardware, simple queries only                     | Yes     | Apache-2.0      |
+| Phi-3 Mini           | 3.8B           | 4         | 7        | Very small, lightweight, good for simple queries                                 | Yes     | MIT             |
+| Mistral 1B           | 1B             | 1         | 2        | Smallest Mistral, fast, for very lightweight tasks and simple queries            | Yes     | Apache-2.0      |
+| Mistral 3B           | 3B             | 3         | 6        | Small, fast, more capable than 1B, still very resource-light                     | Yes     | Apache-2.0      |
+| Mistral 7B           | 7B             | 6         | 10       | Small, fast, efficient, good for quick/simple tasks                              | Yes     | Apache-2.0      |
+| Llama 2 7B           | 7B             | 6         | 10       | Smallest Llama 2, fast, needs little RAM/VRAM, less accurate for complex tasks   | Yes     | Meta (restr.)   |
+| Llama 3 8B           | 8B             | 6         | 10       | Small, efficient, good for basic tasks and fast responses                        | Yes     | Meta (restr.)   |
+| Llama 2 13B          | 13B            | 12        | 20       | Medium, better language skills and reasoning, higher resource use                | Yes     | Meta (restr.)   |
+| Llama 4 Scout 17B    | 17B            | 14        | 24       | Mid-large, strong performance, modern architecture, balances skill and efficiency| Yes     | Meta (restr.)   |
+| Mixtral 8x7B         | 46B (Mixture)  | 24        | 50       | Uses multiple 7B experts, high performance, needs more RAM/VRAM                  | Yes     | Apache-2.0      |
+| DeepSeek 7B          | 7B             | 6         | 10       | Small, efficient, strong at code and reasoning for its size                      | Yes     | DeepSeek        |
+| DeepSeek 67B         | 67B            | 36        | 88       | Large, excels at coding and complex tasks, high-end hardware required            | Yes     | DeepSeek        |
+| Llama 2 70B          | 70B            | 40        | 100      | Large, much better at nuanced tasks, requires high-end hardware                  | Yes     | Meta (restr.)   |
+| Llama 3 70B          | 70B            | 40        | 100      | Large, state-of-the-art, more context and accuracy, high resource demands        | Yes     | Meta (restr.)   |
+| Llama 3.1 405B       | 405B           | 200       | 600      | Extremely large, SOTA reasoning, needs cluster-scale hardware                    | Yes     | Meta (restr.)   |
+| GPT-3.5              | ~13B*          | N/A       | N/A      | Very capable, good for most tasks, only available via API/service                | No      | Proprietary     |
+| GPT-4                | ~70B*          | N/A       | N/A      | Highly capable, advanced reasoning, only available via API/service               | No      | Proprietary     |
+| GPT-4.1              | ~70B*          | N/A       | N/A      | Most advanced GPT (as of 2024), improved reasoning, only via API/service         | No      | Proprietary     |
 
 *Parameter counts for GPT-3.5 and GPT-4 are not official; they are estimated for comparison purposes.
 
