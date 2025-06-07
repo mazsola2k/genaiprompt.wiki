@@ -207,6 +207,14 @@ Windows 10 SDK (not 11, be careful)
 
 <img width="1247" alt="image" src="https://github.com/user-attachments/assets/a63b220d-1547-4372-95d4-ee1d23e0bb1f" />
 
+You should see after the latest version installed:
+```shell
+pip show llama-cpp-python
+Name: llama_cpp_python
+Version: 0.3.9
+Summary: Python bindings for the llama.cpp library
+Home-page: https://github.com/abetlen/llama-cpp-python
+```
 
 3. If you have a laptop mainly with CPU power you good to go with the Ollama implementation
 
