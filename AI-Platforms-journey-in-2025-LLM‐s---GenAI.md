@@ -203,11 +203,7 @@ MSVC v143 - VS 2022 C++ x64/x86 build tools
 C++ CMake tools for Windows
 Windows 10 SDK (not 11, be careful)
 ```
-
-
-
 <img width="1246" alt="image" src="https://github.com/user-attachments/assets/d4eef791-025e-4af7-b359-4e1d1c727d7a" />
-
 
 <img width="1247" alt="image" src="https://github.com/user-attachments/assets/a63b220d-1547-4372-95d4-ee1d23e0bb1f" />
 
