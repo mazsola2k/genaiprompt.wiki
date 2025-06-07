@@ -107,7 +107,7 @@ Download and Install from https://ollama.com/download - available now also on Wi
 <img width="379" alt="image" src="https://github.com/user-attachments/assets/7129e27a-864c-4cec-b5e3-00297bc3cb1f" />
 
 ### Python Chatbot prompt script to interface with Ollama
-[View Ollama Python client SDK on GitHub](https://github.com/mazsola2k/genaiprompt/blob/main/ollama-mistral.py)
+[View Ollama Python client sample](https://github.com/mazsola2k/genaiprompt/blob/main/ollama-mistral.py)
 
 ### Key sections:
 
@@ -230,7 +230,7 @@ Home-page: https://github.com/abetlen/llama-cpp-python
 ```
 
 ### Python Chatbot prompt script with llama_cpp
-[Source of the llama-cpp-python samples](https://github.com/mazsola2k/genaiprompt/blob/main/llama_cpp-llama3-8b-gguf.py)
+[View llama-cpp-python sample](https://github.com/mazsola2k/genaiprompt/blob/main/llama_cpp-llama3-8b-gguf.py)
 
 ### Key Sections
 ```python
@@ -287,7 +287,7 @@ pip install accelerate huggingface-hub
 huggingface-cli login
 ```
 ### Python Chatbot prompt script with Hugging Face / Pytorch
-[View Pytorch samples on GitHub](https://github.com/mazsola2k/genaiprompt/blob/main/pytorch-llama2-7b.py)
+[View Pytorch Hugging Face sample](https://github.com/mazsola2k/genaiprompt/blob/main/pytorch-llama2-7b.py)
 
 ### Key Sections
 ```python
