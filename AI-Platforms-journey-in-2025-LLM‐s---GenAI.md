@@ -218,6 +218,21 @@ Version: 0.3.9
 Summary: Python bindings for the llama.cpp library
 Home-page: https://github.com/abetlen/llama-cpp-python
 ```
+You good to go and test:
+
+```yaml
+python llama_cpp-llama4-17b-gguf.py
+
+Enter your prompt (or type 'exit' to quit):
+> please generate an ansible snippet to automate to install an nginx podman container and expose port 443 to the service
+Response ready in 59.9 seconds.
+
+.
+## To answer your question, here's an Ansible snippet to automate the installation of an Nginx Podman container and expose port 443 to the service:
+
+---
+- name: Install and configure Nginx Podman container
+```
 
 3. If you have a laptop mainly with CPU power you good to go with the Ollama implementation
 
