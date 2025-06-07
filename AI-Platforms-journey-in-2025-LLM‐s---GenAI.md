@@ -95,7 +95,7 @@ Cloud AI APIs are best for production, scale, and up-to-date capabilities, but c
 - **MIT:** Highly permissive; requires attribution.
 - **Proprietary:** API/service only; no download, modification, or self-host.
 
-## Try Ollama on your favourite OS
+## Try Ollama platform on your favourite OS
 
 ### Download
 Download and Install from https://ollama.com/download - available now also on Windows!
@@ -174,7 +174,28 @@ Save the playbook to a file (e.g., `nginx-podman.yml`) and run it using the comm
 ansible-playbook nginx-podman.yml
 ```
 
-2. llama_cpp 
+## Try llama_cpp platform on your favourite OS
+
+first - you have to get the Quantized GGUF modeles / example-s:
+https://huggingface.co/QuantFactory/Meta-Llama-3-8B-Instruct-GGUF/resolve/main/Meta-Llama-3-8B-Instruct.Q4_K_M.ggu
+https://huggingface.co/mradermacher/Llama-4-Scout-17B-6E-Instruct-i1-GGUF/resolve/main/Llama-4-Scout-17B-6E-Instruct.i1-Q4_K_S.gguf
+
+If you are using llama3 and earlier models:
+```python
+pip install llama-cpp-python
+```
+If you use llama4, you have to patch and re-compile the llama-cpp-python package
+```python
+pip install --no-cache-dir --force-reinstall llama-cpp-python --extra-index-url https://abetlen.github.io/llama-cpp-python/whl/cu121/
+```
+if You are on Windows 11:
+Ensure Visual Studio Build Tools installed with the below options:
+MSVC v143 - VS 2022 C++ x64/x86 build tools
+C++ CMake tools for Windows
+Windows 10 SDK (not 11, be careful)
+
+
+
 
 <img width="1246" alt="image" src="https://github.com/user-attachments/assets/d4eef791-025e-4af7-b359-4e1d1c727d7a" />
 
@@ -202,7 +223,6 @@ GGUF/Ollama Model Efficiency Ranking (Light to Heavy)
 | llama2:70b                | 39 GB   | 48 GB   | 64 GB   | **     | Older, large-scale model    |
 | llama4:scout (17B 6E)     | 67 GB   | 24 GB+  | 41 GB   | ***    | Newest MoE, fast-ish        |
 | llama4:maverick (70B+)    | 245 GB  | 64 GB+  | 128 GB  | *      | Massive, high-end only      |
-
 
 
 If you have 67G space - go with llama4
