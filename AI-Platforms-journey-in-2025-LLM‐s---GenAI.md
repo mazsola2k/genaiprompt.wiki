@@ -147,11 +147,9 @@ Below is an example Ansible playbook snippet that installs an Nginx container us
   become: yes
 
   tasks:
-  - name: Install Podman and Nginx image
+  - name: Install Podman
     dnf:
-      name:
-        - podman
-        - nginx
+      name: podman
       state: present
 
   - name: Pull Nginx image
@@ -163,10 +161,11 @@ Below is an example Ansible playbook snippet that installs an Nginx container us
     podman_container:
       name: nginx-container
       image: nginx
-      ports:
+      published_ports:
         - "443:443"
+      restart_policy: always
       state: started
-      restart: yes
+```
 ```
 
 2. llama_cpp 
