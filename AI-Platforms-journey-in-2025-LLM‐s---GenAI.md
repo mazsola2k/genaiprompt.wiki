@@ -234,44 +234,37 @@ Response ready in 59.9 seconds.
 - name: Install and configure Nginx Podman container
 ```
 
-3. If you have a laptop mainly with CPU power you good to go with the Ollama implementation
+## Try Hugging Face 
+If you have nVidia card - do not forget to install CUDA Toolkit https://developer.nvidia.com/cuda-downloads
+You will need to register an account to https://huggingface.co/ and get a token and request model access individually before you can use it (for example llama modells approvals require hours or days to get approved)
 
-
-Download the model. You have few options.
-
-GGUF/Ollama Model Efficiency Ranking (Light to Heavy)
-
-| Model                     | Size    | GPU RAM | CPU RAM | Speed  | Notes                       |
-| phi3:mini (3.8B)          | 1.8 GB  | 4 GB    | 8 GB    | *****  | Very fast, low memory use   |
-| gemma:2b                  | 1.5 GB  | 4 GB    | 8 GB    | *****  | Great for small devices     |
-| tinyllama:1.1b            | 0.9 GB  | 3 GB    | 6 GB    | *****  | Extremely lightweight       |
-| orca-mini:3b              | 1.9 GB  | 4 GB    | 8 GB    | ****   | Efficient, very compact     |
-| llama3:8b                 | 4.7 GB  | 8 GB    | 16 GB   | ****   | Good all-around model       |
-| phi3:medium (14B)         | 7.0 GB  | 10 GB   | 20 GB   | ****   | High quality, balanced size |
-| mistral:7b                | 4.1 GB  | 7 GB    | 16 GB   | ****   | Balanced, multilingual      |
-| codellama:7b              | 4.2 GB  | 7 GB    | 16 GB   | ****   | Optimized for code          |
-| llama3:70b                | 40 GB   | 48 GB   | 64 GB   | **     | Very powerful, but heavy    |
-| llama2:70b                | 39 GB   | 48 GB   | 64 GB   | **     | Older, large-scale model    |
-| llama4:scout (17B 6E)     | 67 GB   | 24 GB+  | 41 GB   | ***    | Newest MoE, fast-ish        |
-| llama4:maverick (70B+)    | 245 GB  | 64 GB+  | 128 GB  | *      | Massive, high-end only      |
-
-
-If you have 67G space - go with llama4
-
-```bash
-ollama pull llama4
-pulling manifest
-Error: pull model manifest: open C:\Users\Peter\.ollama\id_ed25519: The system cannot find the file specified.
-
-(myenv) D:\Dev\genaiprompt>ollama pull llama4
-pulling manifest
-pulling 9d507a36062c:  17% ▕██████████████                                                                    ▏  11 GB/ 67 GB   52 MB/s  17m33s
+```python
+pip install torch torchvision torchaudio --index-url https://download.pytorch.org/whl/cu128
+pip install accelerate huggingface-hub
+huggingface-cli login
 ```
 
-If you have limited space - try the tinyllama
+good to go for testing:
 
 ```bash
->ollama pull tinyllama
-pulling manifest
-pulling 2af3b81862c6:  66% ▕█████████████████████████████████████████████████████                             ▏ 418 MB/637 MB   42 MB/s      5s
+python pytorch-llama2-7b.py
+Enter your Hugging Face token (leave blank to use default login):
+Loading checkpoint shards: 100%|█████████████████████████████████████████████████████| 2/2 [00:00<00:00, 40.64it/s]
+
+Enter your prompt (or type 'exit' to quit):
+> please generate an ansible snippet to automate to install an nginx podman container and expose port 443 to the service
+
+Here is an example Ansible snippet that can be used to automate the installation of an Nginx Podman container and expose port 443 to the service:
+
+---
+- name: Install Nginx and expose port 443
+  podman:
+    image: nginx:latest
+    volumes:
+      - /var/run/docker.sock:/var/run/docker.sock:ro
+      - /path/to/nginx.conf:/etc/nginx/conf.d/default.conf
+    ports:
+      - "443:443"
+    command: ["nginx", "-g", "daemon off;"]
 ```
+
