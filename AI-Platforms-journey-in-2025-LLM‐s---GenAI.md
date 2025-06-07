@@ -129,7 +129,7 @@ if __name__ == "__main__":
 
 Sample prompt:
 
-```bash
+```yaml
 Model 'llama4' pulled successfully.
 Enter your prompt: please generate an ansible snippet to automate to install an nginx podman container and expose port 443 to the service
 Generating response...
