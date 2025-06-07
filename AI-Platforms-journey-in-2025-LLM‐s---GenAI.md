@@ -191,11 +191,8 @@ If you are using llama3 or earlier models:
 pip install llama-cpp-python
 ```
 If you use llama4, you have to patch and re-compile the llama-cpp-python package
-```python
-pip install --no-cache-dir --force-reinstall llama-cpp-python --extra-index-url https://abetlen.github.io/llama-cpp-python/whl/cu121/
-```
 
-if You are on Windows 11:
+additionally if You are on Windows 11:
 
 ```powershell
 Ensure Visual Studio Build Tools installed with the below options:
@@ -207,7 +204,11 @@ Windows 10 SDK (not 11, be careful)
 
 <img width="1247" alt="image" src="https://github.com/user-attachments/assets/a63b220d-1547-4372-95d4-ee1d23e0bb1f" />
 
-You should see after the latest version installed:
+```python
+pip install --no-cache-dir --force-reinstall llama-cpp-python --extra-index-url https://abetlen.github.io/llama-cpp-python/whl/cu121/
+```
+
+You should see after the latest version compiled and installed:
 ```shell
 pip show llama-cpp-python
 Name: llama_cpp_python
