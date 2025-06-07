@@ -187,7 +187,7 @@ https://huggingface.co/QuantFactory/Meta-Llama-3-8B-Instruct-GGUF/resolve/main/M
 https://huggingface.co/mradermacher/Llama-4-Scout-17B-6E-Instruct-i1-GGUF/resolve/main/Llama-4-Scout-17B-6E-Instruct.i1-Q4_K_S.gguf
 ```
 
-## If you are using llama3 or earlier models - pip install
+### If you are using llama3 or earlier models - pip install
 ```python
 pip install llama-cpp-python
 ```
