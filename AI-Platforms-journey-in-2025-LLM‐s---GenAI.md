@@ -107,7 +107,7 @@ Download and Install from https://ollama.com/download - available now also on Wi
 Key sections:
 
 ```python
-OLLAMA_MODEL = "mistral"
+OLLAMA_MODEL = "llama4" #alternative you can try also "mistral"
 OLLAMA_URL = "http://localhost:11434"
 def ensure_model(model):
 ```
@@ -125,10 +125,49 @@ if __name__ == "__main__":
             if prompt.strip().lower() == "exit":
                 break
             generate_response(prompt)
-
 ```
 
+Sample prompt:
 
+```bash
+Model 'llama4' pulled successfully.
+Enter your prompt: please generate an ansible snippet to automate to install an nginx podman container and expose port 443 to the service
+Generating response...
+
+Generated Output:
+**Installing Nginx with Podman using Ansible**
+====================================================
+
+Below is an example Ansible playbook snippet that installs an Nginx container using Podman and exposes port 443.
+
+```yml
+---
+- name: Install and run Nginx container with Podman
+  hosts: [localhost]
+  become: yes
+
+  tasks:
+  - name: Install Podman and Nginx image
+    dnf:
+      name:
+        - podman
+        - nginx
+      state: present
+
+  - name: Pull Nginx image
+    podman_image:
+      name: nginx
+      state: present
+
+  - name: Run Nginx container
+    podman_container:
+      name: nginx-container
+      image: nginx
+      ports:
+        - "443:443"
+      state: started
+      restart: yes
+```
 
 2. llama_cpp 
 
