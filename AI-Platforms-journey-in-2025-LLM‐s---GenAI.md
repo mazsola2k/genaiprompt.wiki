@@ -109,7 +109,7 @@ Download and Install from https://ollama.com/download - available now also on Wi
 ### Key sections:
 
 ```python
-OLLAMA_MODEL = "llama4" #alternative you can try also "mistral"
+OLLAMA_MODEL = "llama4" #alternative you can try others for ex: "mistral"
 OLLAMA_URL = "http://localhost:11434"
 def ensure_model(model):
 ```
@@ -129,9 +129,15 @@ if __name__ == "__main__":
             generate_response(prompt)
 ```
 
-### Sample prompt:
+### Good to go for testing
 
-```yaml
+```python
+python ollama-llama4.py
+Ollama Llama4 CLI. Type your prompt and press Enter. Type 'exit' to quit.
+
+Pulling model 'llama4' from Ollama Hub...
+pulling 9d507a36062c
+
 Model 'llama4' pulled successfully.
 Enter your prompt: please generate an ansible snippet to automate to install an nginx podman container and expose port 443 to the service
 Generating response...
@@ -219,7 +225,7 @@ Version: 0.3.9
 Summary: Python bindings for the llama.cpp library
 Home-page: https://github.com/abetlen/llama-cpp-python
 ```
-You good to go and test:
+### You good to go and test:
 
 ```yaml
 python llama_cpp-llama4-17b-gguf.py
