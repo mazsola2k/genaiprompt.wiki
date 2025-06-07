@@ -104,7 +104,7 @@ Download and Install from https://ollama.com/download - available now also on Wi
 ### Python Chatbot prompt script to interface with Ollama
 [View Ollama Python client SDK on GitHub](https://github.com/mazsola2k/genaiprompt/blob/main/ollama-mistral.py)
 
-Key sections:
+## Key sections:
 
 ```python
 OLLAMA_MODEL = "llama4" #alternative you can try also "mistral"
@@ -127,7 +127,7 @@ if __name__ == "__main__":
             generate_response(prompt)
 ```
 
-Sample prompt:
+## Sample prompt:
 
 ```yaml
 Model 'llama4' pulled successfully.
@@ -176,11 +176,14 @@ ansible-playbook nginx-podman.yml
 
 ## Try llama_cpp platform on your favourite OS
 
-first - you have to get the Quantized GGUF modeles / example-s:
+##  for llama_cpp you have to download the models your own
+```bash
+To get the Quantized GGUF models / example-s:
 https://huggingface.co/QuantFactory/Meta-Llama-3-8B-Instruct-GGUF/resolve/main/Meta-Llama-3-8B-Instruct.Q4_K_M.ggu
 https://huggingface.co/mradermacher/Llama-4-Scout-17B-6E-Instruct-i1-GGUF/resolve/main/Llama-4-Scout-17B-6E-Instruct.i1-Q4_K_S.gguf
+```
 
-If you are using llama3 and earlier models:
+If you are using llama3 or earlier models:
 ```python
 pip install llama-cpp-python
 ```
@@ -188,12 +191,15 @@ If you use llama4, you have to patch and re-compile the llama-cpp-python package
 ```python
 pip install --no-cache-dir --force-reinstall llama-cpp-python --extra-index-url https://abetlen.github.io/llama-cpp-python/whl/cu121/
 ```
+
 if You are on Windows 11:
+
+```powershell
 Ensure Visual Studio Build Tools installed with the below options:
 MSVC v143 - VS 2022 C++ x64/x86 build tools
 C++ CMake tools for Windows
 Windows 10 SDK (not 11, be careful)
-
+```
 
 
 
