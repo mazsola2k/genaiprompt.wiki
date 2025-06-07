@@ -165,7 +165,13 @@ Below is an example Ansible playbook snippet that installs an Nginx container us
         - "443:443"
       restart_policy: always
       state: started
-```
+
+**Example Usage**
+-----------------
+
+Save the playbook to a file (e.g., `nginx-podman.yml`) and run it using the command:
+
+ansible-playbook nginx-podman.yml
 ```
 
 2. llama_cpp 
