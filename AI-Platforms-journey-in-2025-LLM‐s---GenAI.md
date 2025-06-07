@@ -204,6 +204,8 @@ Windows 10 SDK (not 11, be careful)
 
 <img width="1247" alt="image" src="https://github.com/user-attachments/assets/a63b220d-1547-4372-95d4-ee1d23e0bb1f" />
 
+Start the patched version pip package compilation and install:
+
 ```python
 pip install --no-cache-dir --force-reinstall llama-cpp-python --extra-index-url https://abetlen.github.io/llama-cpp-python/whl/cu121/
 ```
