@@ -176,7 +176,10 @@ ansible-playbook nginx-podman.yml
 
 ## Try llama_cpp platform on your favourite OS
 
-##  for llama_cpp you have to download the models your own
+- **llama.cpp:** Fast, open-source C/C++ library for running Llama and similar LLMs locally on CPUs or lightweight hardware, supporting quantized models and cross-platform use.
+- **lama-cpp-python:** Python bindings for llama.cpp, making it easy to use llama.cpp’s efficient local inference from Python code and integrate with Python ML workflows.
+
+###  for llama_cpp you have to download the models your own
 ```bash
 To get the Quantized GGUF models / example-s:
 https://huggingface.co/QuantFactory/Meta-Llama-3-8B-Instruct-GGUF/resolve/main/Meta-Llama-3-8B-Instruct.Q4_K_M.ggu
