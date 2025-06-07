@@ -228,7 +228,6 @@ Enter your prompt (or type 'exit' to quit):
 > please generate an ansible snippet to automate to install an nginx podman container and expose port 443 to the service
 Response ready in 59.9 seconds.
 
-.
 ## To answer your question, here's an Ansible snippet to automate the installation of an Nginx Podman container and expose port 443 to the service:
 
 ---
@@ -247,6 +246,27 @@ Models approval - You will need to request model access individually before you 
 pip install torch torchvision torchaudio --index-url https://download.pytorch.org/whl/cu128
 pip install accelerate huggingface-hub
 huggingface-cli login
+```
+## Python Chatbot prompt script with Hugging Face / Pytorch
+[View Pytorch samples on GitHub](https://github.com/mazsola2k/genaiprompt/blob/main/pytorch-llama2-7b.py)
+
+## Key Sections
+```python
+model_name = "meta-llama/Llama-2-7b-chat-hf"
+tokenizer = AutoTokenizer.from_pretrained(model_name, token=hf_token)
+device = torch.device("cuda" if torch.cuda.is_available() else "cpu")
+model = AutoModelForCausalLM.from_pretrained(model_name, torch_dtype=torch.float16, token=hf_token).to(device)
+```
+```python
+    inputs = tokenizer(f"Question: {prompt}\nAnswer:", return_tensors="pt").to(device)
+    output_ids = model.generate(
+        **inputs,
+        max_new_tokens=150,
+        do_sample=True,
+        top_p=0.8,
+        top_k=10,
+        temperature=0.7,
+    )
 ```
 
 good to go for testing:
