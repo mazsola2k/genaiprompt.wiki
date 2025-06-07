@@ -186,11 +186,11 @@ https://huggingface.co/QuantFactory/Meta-Llama-3-8B-Instruct-GGUF/resolve/main/M
 https://huggingface.co/mradermacher/Llama-4-Scout-17B-6E-Instruct-i1-GGUF/resolve/main/Llama-4-Scout-17B-6E-Instruct.i1-Q4_K_S.gguf
 ```
 
-If you are using llama3 or earlier models:
+## If you are using llama3 or earlier models - pip install
 ```python
 pip install llama-cpp-python
 ```
-If you use llama4, you have to patch and re-compile the llama-cpp-python package
+### If you use llama4 you need to patch and recompile
 
 additionally if You are on Windows 11:
 
