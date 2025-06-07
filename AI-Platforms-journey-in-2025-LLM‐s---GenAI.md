@@ -106,7 +106,7 @@ Download and Install from https://ollama.com/download - available now also on Wi
 ### Python Chatbot prompt script to interface with Ollama
 [View Ollama Python client SDK on GitHub](https://github.com/mazsola2k/genaiprompt/blob/main/ollama-mistral.py)
 
-## Key sections:
+### Key sections:
 
 ```python
 OLLAMA_MODEL = "llama4" #alternative you can try also "mistral"
@@ -129,7 +129,7 @@ if __name__ == "__main__":
             generate_response(prompt)
 ```
 
-## Sample prompt:
+### Sample prompt:
 
 ```yaml
 Model 'llama4' pulled successfully.
@@ -237,7 +237,7 @@ Response ready in 59.9 seconds.
 ## Try Hugging Face 
 Hugging Face is known for its open-source Transformers library, which provides easy access to advanced machine learning models for natural language processing. It also hosts the Hugging Face Hub, a platform for sharing models and datasets, supporting collaborative and accessible AI development.
 
-## Peparations
+### Peparations
 Cuda - If you have nVidia card - do not forget to install CUDA Toolkit https://developer.nvidia.com/cuda-downloads
 Huggingface account - You will need to register an account to https://huggingface.co/ and get a token.
 Models approval - You will need to request model access individually before you can use it (for example meta's llama modells approvals require hours or days to get approved)
@@ -247,10 +247,10 @@ pip install torch torchvision torchaudio --index-url https://download.pytorch.or
 pip install accelerate huggingface-hub
 huggingface-cli login
 ```
-## Python Chatbot prompt script with Hugging Face / Pytorch
+### Python Chatbot prompt script with Hugging Face / Pytorch
 [View Pytorch samples on GitHub](https://github.com/mazsola2k/genaiprompt/blob/main/pytorch-llama2-7b.py)
 
-## Key Sections
+### Key Sections
 ```python
 model_name = "meta-llama/Llama-2-7b-chat-hf"
 tokenizer = AutoTokenizer.from_pretrained(model_name, token=hf_token)
@@ -268,8 +268,7 @@ model = AutoModelForCausalLM.from_pretrained(model_name, torch_dtype=torch.float
         temperature=0.7,
     )
 ```
-
-good to go for testing:
+### good to go for testing:
 
 ```bash
 python pytorch-llama2-7b.py
