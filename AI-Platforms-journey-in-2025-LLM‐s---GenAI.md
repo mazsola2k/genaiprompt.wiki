@@ -95,7 +95,9 @@ Cloud AI APIs are best for production, scale, and up-to-date capabilities, but c
 - **MIT:** Highly permissive; requires attribution.
 - **Proprietary:** API/service only; no download, modification, or self-host.
 
-## Try Ollama platform on your favourite OS
+## Try Ollama platform
+
+Ollama is a platform and toolset that simplifies running large language models locally on your own hardware. It provides an easy interface for downloading, managing, and interacting with open-source AI models, focusing on privacy, speed, and user control. Ollama is popular for enabling fast, offline AI model inference without relying on cloud services.
 
 ### Download
 Download and Install from https://ollama.com/download - available now also on Windows!
@@ -174,8 +176,7 @@ Save the playbook to a file (e.g., `nginx-podman.yml`) and run it using the comm
 ansible-playbook nginx-podman.yml
 ```
 
-## Try llama_cpp platform on your favourite OS
-
+## Try llama_cpp platform
 - **llama.cpp:** Fast, open-source C/C++ library for running Llama and similar LLMs locally on CPUs or lightweight hardware, supporting quantized models and cross-platform use.
 - **lama-cpp-python:** Python bindings for llama.cpp, making it easy to use llama.cpp’s efficient local inference from Python code and integrate with Python ML workflows.
 
@@ -235,8 +236,12 @@ Response ready in 59.9 seconds.
 ```
 
 ## Try Hugging Face 
-If you have nVidia card - do not forget to install CUDA Toolkit https://developer.nvidia.com/cuda-downloads
-You will need to register an account to https://huggingface.co/ and get a token and request model access individually before you can use it (for example llama modells approvals require hours or days to get approved)
+Hugging Face is known for its open-source Transformers library, which provides easy access to advanced machine learning models for natural language processing. It also hosts the Hugging Face Hub, a platform for sharing models and datasets, supporting collaborative and accessible AI development.
+
+## Peparations
+Cuda - If you have nVidia card - do not forget to install CUDA Toolkit https://developer.nvidia.com/cuda-downloads
+Huggingface account - You will need to register an account to https://huggingface.co/ and get a token.
+Models approval - You will need to request model access individually before you can use it (for example meta's llama modells approvals require hours or days to get approved)
 
 ```python
 pip install torch torchvision torchaudio --index-url https://download.pytorch.org/whl/cu128
